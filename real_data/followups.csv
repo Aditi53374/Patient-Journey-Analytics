@@ -1,0 +1,1006 @@
+followup_id,prescription_id,followup_date,followup_type,outcome,notes
+1,1,2023-04-07 21:00:00,Email Check-in,Improved,Patient reported good response to treatment
+2,2,2023-04-28 04:00:00,Email Check-in,Worsened,Patient reported moderate response to treatment
+3,4,2022-10-01 21:00:00,Email Check-in,Stable,Patient reported good response to treatment
+4,5,2022-10-02 01:00:00,Video Call,Stable,Patient reported moderate response to treatment
+5,7,2022-02-13 10:00:00,In-Person Visit,Stable,Patient reported moderate response to treatment
+6,9,2022-10-06 05:00:00,Video Call,Improved,Patient reported poor response to treatment
+7,10,2023-03-03 11:00:00,Email Check-in,Improved,Patient reported poor response to treatment
+8,12,2023-12-23 11:00:00,Telehealth,Worsened,Patient reported good response to treatment
+9,13,2022-06-26 20:00:00,Phone Call,Stable,Patient reported good response to treatment
+10,14,2022-06-22 15:00:00,Video Call,Improved,Patient reported good response to treatment
+11,16,2022-11-07 04:00:00,Video Call,No Change,Patient reported good response to treatment
+12,18,2022-12-22 22:00:00,Telehealth,Improved,Patient reported moderate response to treatment
+13,25,2023-06-15 22:00:00,Phone Call,Improved,Patient reported good response to treatment
+14,26,2022-12-09 01:00:00,In-Person Visit,Improved,Patient reported moderate response to treatment
+15,27,2022-11-22 17:00:00,Telehealth,Improved,Patient reported poor response to treatment
+16,28,2023-10-14 05:00:00,Phone Call,Adverse Event,Patient reported good response to treatment
+17,29,2023-08-02 15:00:00,Video Call,Improved,Patient reported poor response to treatment
+18,32,2023-06-04 14:00:00,Video Call,No Change,Patient reported poor response to treatment
+19,33,2023-12-07 04:00:00,Telehealth,Stable,Patient reported moderate response to treatment
+20,34,2023-07-10 19:00:00,Telehealth,Stable,Patient reported poor response to treatment
+21,36,2023-09-22 08:00:00,In-Person Visit,Improved,Patient reported good response to treatment
+22,38,2023-03-17 19:00:00,Video Call,Improved,Patient reported moderate response to treatment
+23,39,2023-08-28 18:00:00,In-Person Visit,Improved,Patient reported poor response to treatment
+24,40,2022-01-17 19:00:00,In-Person Visit,Stable,Patient reported good response to treatment
+25,41,2023-12-27 13:00:00,In-Person Visit,Stable,Patient reported good response to treatment
+26,42,2022-02-21 16:00:00,Email Check-in,Stable,Patient reported good response to treatment
+27,43,2022-12-08 00:00:00,Telehealth,Improved,Patient reported moderate response to treatment
+28,46,2022-07-27 19:00:00,Phone Call,Improved,Patient reported moderate response to treatment
+29,47,2022-08-07 06:00:00,Phone Call,Improved,Patient reported moderate response to treatment
+30,48,2022-11-13 18:00:00,In-Person Visit,Stable,Patient reported moderate response to treatment
+31,49,2022-02-21 15:00:00,Video Call,Stable,Patient reported poor response to treatment
+32,50,2022-02-26 22:00:00,In-Person Visit,Improved,Patient reported poor response to treatment
+33,52,2023-04-25 14:00:00,Telehealth,Discontinued Treatment,Patient reported poor response to treatment
+34,53,2023-05-18 16:00:00,Telehealth,Improved,Patient reported moderate response to treatment
+35,54,2023-10-10 03:00:00,Video Call,Stable,Patient reported poor response to treatment
+36,55,2022-02-25 11:00:00,In-Person Visit,Improved,Patient reported good response to treatment
+37,56,2022-03-14 08:00:00,Video Call,Stable,Patient reported poor response to treatment
+38,57,2022-07-07 23:00:00,Phone Call,Improved,Patient reported poor response to treatment
+39,59,2022-06-05 12:00:00,Phone Call,Improved,Patient reported poor response to treatment
+40,60,2022-03-16 16:00:00,Phone Call,Stable,Patient reported good response to treatment
+41,61,2023-11-18 04:00:00,Video Call,Improved,Patient reported good response to treatment
+42,63,2022-05-31 05:00:00,Telehealth,Stable,Patient reported poor response to treatment
+43,64,2022-07-08 11:00:00,Phone Call,Stable,Patient reported moderate response to treatment
+44,66,2022-03-27 09:00:00,In-Person Visit,Stable,Patient reported poor response to treatment
+45,67,2023-02-22 05:00:00,Phone Call,Improved,Patient reported moderate response to treatment
+46,68,2023-02-04 03:00:00,Telehealth,No Change,Patient reported poor response to treatment
+47,69,2023-11-07 12:00:00,In-Person Visit,Improved,Patient reported good response to treatment
+48,70,2023-04-09 09:00:00,Video Call,Worsened,Patient reported good response to treatment
+49,71,2022-11-03 14:00:00,Telehealth,Stable,Patient reported moderate response to treatment
+50,72,2023-12-31 13:00:00,In-Person Visit,Discontinued Treatment,Patient reported moderate response to treatment
+51,73,2022-10-16 05:00:00,Video Call,Worsened,Patient reported good response to treatment
+52,75,2023-04-01 17:00:00,Telehealth,Discontinued Treatment,Patient reported good response to treatment
+53,76,2023-11-08 11:00:00,Telehealth,Improved,Patient reported poor response to treatment
+54,77,2023-05-29 00:00:00,Video Call,Improved,Patient reported good response to treatment
+55,79,2023-08-09 03:00:00,Email Check-in,Discontinued Treatment,Patient reported moderate response to treatment
+56,81,2022-12-04 01:00:00,Phone Call,Improved,Patient reported poor response to treatment
+57,83,2024-01-04 00:00:00,Phone Call,Improved,Patient reported moderate response to treatment
+58,84,2022-11-15 00:00:00,Video Call,Improved,Patient reported moderate response to treatment
+59,85,2022-11-24 05:00:00,Telehealth,No Change,Patient reported moderate response to treatment
+60,87,2023-08-17 08:00:00,Phone Call,Stable,Patient reported moderate response to treatment
+61,88,2022-06-26 18:00:00,In-Person Visit,Improved,Patient reported moderate response to treatment
+62,89,2022-05-09 13:00:00,Telehealth,Improved,Patient reported good response to treatment
+63,91,2023-12-13 13:00:00,Email Check-in,Stable,Patient reported moderate response to treatment
+64,94,2023-01-06 21:00:00,Video Call,No Change,Patient reported good response to treatment
+65,97,2023-12-12 21:00:00,Video Call,Improved,Patient reported poor response to treatment
+66,98,2022-10-19 22:00:00,In-Person Visit,Improved,Patient reported moderate response to treatment
+67,99,2022-02-14 10:00:00,Telehealth,Improved,Patient reported good response to treatment
+68,100,2022-02-14 05:00:00,In-Person Visit,Stable,Patient reported poor response to treatment
+69,102,2023-02-10 00:00:00,Email Check-in,Improved,Patient reported moderate response to treatment
+70,105,2022-09-05 08:00:00,Telehealth,Improved,Patient reported poor response to treatment
+71,108,2022-09-01 01:00:00,In-Person Visit,Stable,Patient reported poor response to treatment
+72,112,2023-09-26 05:00:00,In-Person Visit,Stable,Patient reported poor response to treatment
+73,113,2022-09-30 19:00:00,Video Call,Improved,Patient reported poor response to treatment
+74,114,2022-09-03 04:00:00,In-Person Visit,Improved,Patient reported moderate response to treatment
+75,115,2023-01-04 11:00:00,Email Check-in,Improved,Patient reported good response to treatment
+76,120,2023-10-26 03:00:00,Phone Call,Stable,Patient reported moderate response to treatment
+77,123,2022-09-19 17:00:00,Phone Call,Stable,Patient reported poor response to treatment
+78,124,2023-02-17 14:00:00,Phone Call,Improved,Patient reported moderate response to treatment
+79,125,2023-11-19 08:00:00,Phone Call,Worsened,Patient reported good response to treatment
+80,129,2023-10-19 07:00:00,Phone Call,Improved,Patient reported poor response to treatment
+81,131,2023-03-21 17:00:00,Phone Call,No Change,Patient reported poor response to treatment
+82,132,2023-09-23 09:00:00,In-Person Visit,Stable,Patient reported poor response to treatment
+83,134,2022-12-25 21:00:00,In-Person Visit,Stable,Patient reported moderate response to treatment
+84,135,2023-03-26 00:00:00,Email Check-in,Stable,Patient reported good response to treatment
+85,137,2023-02-10 16:00:00,Video Call,Discontinued Treatment,Patient reported good response to treatment
+86,139,2023-08-10 19:00:00,In-Person Visit,Improved,Patient reported poor response to treatment
+87,140,2023-08-09 16:00:00,Video Call,Worsened,Patient reported poor response to treatment
+88,142,2023-02-20 10:00:00,Telehealth,Improved,Patient reported moderate response to treatment
+89,143,2022-04-15 08:00:00,Telehealth,No Change,Patient reported good response to treatment
+90,146,2023-10-31 02:00:00,Email Check-in,Improved,Patient reported moderate response to treatment
+91,148,2023-08-02 20:00:00,Email Check-in,Adverse Event,Patient reported moderate response to treatment
+92,150,2023-09-23 13:00:00,In-Person Visit,Stable,Patient reported poor response to treatment
+93,151,2022-10-25 04:00:00,In-Person Visit,Improved,Patient reported good response to treatment
+94,155,2023-01-21 18:00:00,Telehealth,Stable,Patient reported moderate response to treatment
+95,156,2022-07-14 07:00:00,Video Call,Worsened,Patient reported moderate response to treatment
+96,158,2023-01-27 21:00:00,Phone Call,No Change,Patient reported good response to treatment
+97,159,2023-11-08 04:00:00,In-Person Visit,Improved,Patient reported poor response to treatment
+98,164,2022-11-09 09:00:00,Telehealth,Improved,Patient reported moderate response to treatment
+99,165,2022-03-20 11:00:00,Email Check-in,Adverse Event,Patient reported good response to treatment
+100,166,2022-05-11 13:00:00,Video Call,Improved,Patient reported poor response to treatment
+101,167,2022-11-25 22:00:00,Phone Call,Improved,Patient reported poor response to treatment
+102,168,2022-05-17 23:00:00,Email Check-in,No Change,Patient reported moderate response to treatment
+103,169,2023-04-07 10:00:00,Phone Call,Improved,Patient reported moderate response to treatment
+104,170,2023-03-25 22:00:00,Telehealth,Discontinued Treatment,Patient reported good response to treatment
+105,174,2022-01-20 10:00:00,Email Check-in,Discontinued Treatment,Patient reported poor response to treatment
+106,175,2023-04-07 14:00:00,Phone Call,No Change,Patient reported good response to treatment
+107,176,2023-03-25 03:00:00,Phone Call,Improved,Patient reported poor response to treatment
+108,177,2022-05-30 07:00:00,In-Person Visit,Discontinued Treatment,Patient reported good response to treatment
+109,179,2022-03-28 21:00:00,Phone Call,Stable,Patient reported moderate response to treatment
+110,180,2023-04-09 16:00:00,Email Check-in,Improved,Patient reported moderate response to treatment
+111,183,2022-12-25 04:00:00,Email Check-in,No Change,Patient reported poor response to treatment
+112,185,2022-08-05 21:00:00,Phone Call,Worsened,Patient reported moderate response to treatment
+113,188,2023-08-04 09:00:00,Phone Call,Adverse Event,Patient reported poor response to treatment
+114,189,2022-05-24 14:00:00,In-Person Visit,Stable,Patient reported good response to treatment
+115,191,2023-12-27 22:00:00,Telehealth,Stable,Patient reported good response to treatment
+116,192,2023-07-21 16:00:00,Video Call,Stable,Patient reported moderate response to treatment
+117,193,2023-07-23 06:00:00,In-Person Visit,Stable,Patient reported poor response to treatment
+118,195,2022-02-01 03:00:00,Telehealth,Stable,Patient reported moderate response to treatment
+119,196,2022-02-12 07:00:00,Email Check-in,Stable,Patient reported moderate response to treatment
+120,201,2022-01-14 15:00:00,Phone Call,Stable,Patient reported poor response to treatment
+121,202,2023-08-26 10:00:00,Video Call,No Change,Patient reported moderate response to treatment
+122,204,2023-01-05 08:00:00,Phone Call,Improved,Patient reported moderate response to treatment
+123,205,2022-04-14 13:00:00,Telehealth,Stable,Patient reported moderate response to treatment
+124,206,2022-05-02 12:00:00,Video Call,Discontinued Treatment,Patient reported moderate response to treatment
+125,207,2022-11-23 03:00:00,Phone Call,No Change,Patient reported moderate response to treatment
+126,208,2023-05-09 14:00:00,Phone Call,Discontinued Treatment,Patient reported good response to treatment
+127,209,2022-10-08 01:00:00,In-Person Visit,Worsened,Patient reported poor response to treatment
+128,210,2023-06-19 23:00:00,In-Person Visit,Improved,Patient reported poor response to treatment
+129,211,2023-06-12 14:00:00,Video Call,Improved,Patient reported poor response to treatment
+130,213,2023-12-02 11:00:00,Telehealth,Improved,Patient reported good response to treatment
+131,214,2022-08-13 05:00:00,Telehealth,No Change,Patient reported moderate response to treatment
+132,216,2023-02-13 09:00:00,Phone Call,Adverse Event,Patient reported poor response to treatment
+133,217,2023-02-08 11:00:00,Phone Call,No Change,Patient reported poor response to treatment
+134,219,2023-06-30 09:00:00,Phone Call,No Change,Patient reported moderate response to treatment
+135,221,2023-05-09 19:00:00,Video Call,Worsened,Patient reported moderate response to treatment
+136,222,2023-05-02 15:00:00,Telehealth,Worsened,Patient reported good response to treatment
+137,223,2022-10-25 19:00:00,Email Check-in,Adverse Event,Patient reported poor response to treatment
+138,224,2022-10-30 11:00:00,Telehealth,No Change,Patient reported poor response to treatment
+139,226,2022-09-23 19:00:00,Telehealth,Improved,Patient reported good response to treatment
+140,227,2023-08-26 01:00:00,Video Call,Improved,Patient reported moderate response to treatment
+141,231,2023-08-01 18:00:00,Phone Call,Improved,Patient reported moderate response to treatment
+142,232,2022-03-07 16:00:00,In-Person Visit,Improved,Patient reported poor response to treatment
+143,236,2023-09-23 21:00:00,Video Call,Improved,Patient reported poor response to treatment
+144,238,2022-10-25 23:00:00,Video Call,Improved,Patient reported moderate response to treatment
+145,239,2022-10-23 20:00:00,Phone Call,Improved,Patient reported moderate response to treatment
+146,240,2023-12-12 03:00:00,Video Call,Improved,Patient reported good response to treatment
+147,241,2023-02-04 02:00:00,Video Call,Stable,Patient reported good response to treatment
+148,243,2023-03-03 22:00:00,Telehealth,Stable,Patient reported poor response to treatment
+149,244,2023-03-01 13:00:00,In-Person Visit,Adverse Event,Patient reported poor response to treatment
+150,245,2023-02-15 20:00:00,In-Person Visit,Stable,Patient reported poor response to treatment
+151,248,2023-10-15 05:00:00,Video Call,Worsened,Patient reported poor response to treatment
+152,249,2023-06-03 12:00:00,Video Call,Stable,Patient reported moderate response to treatment
+153,250,2023-12-25 12:00:00,Telehealth,Discontinued Treatment,Patient reported moderate response to treatment
+154,251,2023-12-22 00:00:00,Phone Call,Stable,Patient reported moderate response to treatment
+155,252,2022-09-27 05:00:00,Telehealth,Worsened,Patient reported good response to treatment
+156,255,2022-02-02 21:00:00,Telehealth,Discontinued Treatment,Patient reported moderate response to treatment
+157,259,2022-11-14 18:00:00,Phone Call,Adverse Event,Patient reported moderate response to treatment
+158,261,2023-04-07 07:00:00,Email Check-in,Improved,Patient reported good response to treatment
+159,262,2023-04-03 13:00:00,Telehealth,Stable,Patient reported moderate response to treatment
+160,263,2022-05-11 04:00:00,Email Check-in,Stable,Patient reported moderate response to treatment
+161,264,2022-01-18 21:00:00,Telehealth,Stable,Patient reported good response to treatment
+162,265,2022-01-26 14:00:00,In-Person Visit,Improved,Patient reported poor response to treatment
+163,266,2023-02-09 01:00:00,Telehealth,Improved,Patient reported moderate response to treatment
+164,269,2022-04-07 16:00:00,Video Call,Improved,Patient reported good response to treatment
+165,276,2023-04-18 16:00:00,In-Person Visit,Improved,Patient reported poor response to treatment
+166,278,2022-06-10 02:00:00,Phone Call,Stable,Patient reported good response to treatment
+167,279,2023-09-08 01:00:00,In-Person Visit,Improved,Patient reported good response to treatment
+168,284,2022-07-06 19:00:00,Email Check-in,No Change,Patient reported good response to treatment
+169,287,2023-12-08 06:00:00,Email Check-in,Improved,Patient reported good response to treatment
+170,288,2022-11-11 23:00:00,Phone Call,Improved,Patient reported poor response to treatment
+171,293,2023-09-13 14:00:00,Video Call,Discontinued Treatment,Patient reported good response to treatment
+172,295,2023-01-22 16:00:00,In-Person Visit,Improved,Patient reported moderate response to treatment
+173,296,2022-12-12 23:00:00,Email Check-in,Improved,Patient reported good response to treatment
+174,297,2022-05-28 21:00:00,Video Call,Improved,Patient reported poor response to treatment
+175,298,2022-06-09 08:00:00,Phone Call,Improved,Patient reported poor response to treatment
+176,299,2023-05-17 07:00:00,Telehealth,Improved,Patient reported poor response to treatment
+177,303,2023-04-16 22:00:00,Video Call,Improved,Patient reported moderate response to treatment
+178,304,2022-06-03 04:00:00,In-Person Visit,Improved,Patient reported good response to treatment
+179,306,2023-12-21 07:00:00,Telehealth,Stable,Patient reported moderate response to treatment
+180,307,2023-10-12 08:00:00,Phone Call,Improved,Patient reported moderate response to treatment
+181,308,2022-05-31 13:00:00,Phone Call,Worsened,Patient reported poor response to treatment
+182,309,2022-05-20 16:00:00,Telehealth,Stable,Patient reported moderate response to treatment
+183,312,2022-11-17 19:00:00,In-Person Visit,Stable,Patient reported poor response to treatment
+184,313,2023-05-03 23:00:00,Telehealth,Improved,Patient reported good response to treatment
+185,314,2023-05-14 15:00:00,Email Check-in,Improved,Patient reported moderate response to treatment
+186,315,2023-03-20 03:00:00,Phone Call,Adverse Event,Patient reported moderate response to treatment
+187,318,2023-01-20 20:00:00,Video Call,Stable,Patient reported poor response to treatment
+188,319,2023-07-04 19:00:00,In-Person Visit,No Change,Patient reported good response to treatment
+189,320,2023-07-14 05:00:00,Telehealth,Stable,Patient reported good response to treatment
+190,323,2022-09-28 18:00:00,In-Person Visit,Improved,Patient reported moderate response to treatment
+191,324,2022-06-08 22:00:00,Video Call,Improved,Patient reported poor response to treatment
+192,325,2022-11-28 16:00:00,Video Call,Improved,Patient reported good response to treatment
+193,326,2022-11-25 13:00:00,Email Check-in,Adverse Event,Patient reported moderate response to treatment
+194,327,2023-10-26 08:00:00,Email Check-in,Improved,Patient reported good response to treatment
+195,329,2023-11-18 01:00:00,Phone Call,Improved,Patient reported poor response to treatment
+196,330,2023-11-06 09:00:00,Phone Call,Improved,Patient reported moderate response to treatment
+197,332,2022-04-27 04:00:00,Telehealth,Discontinued Treatment,Patient reported poor response to treatment
+198,333,2023-06-14 15:00:00,Video Call,Improved,Patient reported poor response to treatment
+199,335,2023-07-07 16:00:00,Telehealth,Adverse Event,Patient reported moderate response to treatment
+200,336,2023-11-04 17:00:00,Phone Call,Discontinued Treatment,Patient reported moderate response to treatment
+201,337,2023-10-17 08:00:00,Phone Call,Improved,Patient reported moderate response to treatment
+202,338,2022-08-11 19:00:00,Phone Call,Improved,Patient reported good response to treatment
+203,339,2022-08-18 03:00:00,In-Person Visit,Improved,Patient reported good response to treatment
+204,341,2022-08-26 04:00:00,In-Person Visit,Worsened,Patient reported good response to treatment
+205,344,2023-02-15 20:00:00,Phone Call,Improved,Patient reported poor response to treatment
+206,346,2022-06-29 19:00:00,Email Check-in,Improved,Patient reported poor response to treatment
+207,348,2022-03-11 12:00:00,In-Person Visit,Improved,Patient reported poor response to treatment
+208,349,2022-05-15 22:00:00,Telehealth,Stable,Patient reported good response to treatment
+209,352,2024-01-09 22:00:00,Email Check-in,Stable,Patient reported moderate response to treatment
+210,353,2023-08-15 13:00:00,Telehealth,Improved,Patient reported good response to treatment
+211,354,2023-08-20 17:00:00,Email Check-in,No Change,Patient reported good response to treatment
+212,359,2022-04-04 09:00:00,Video Call,Stable,Patient reported good response to treatment
+213,361,2022-05-17 07:00:00,In-Person Visit,Improved,Patient reported good response to treatment
+214,363,2022-01-31 23:00:00,Video Call,Improved,Patient reported moderate response to treatment
+215,364,2023-02-01 12:00:00,Telehealth,No Change,Patient reported poor response to treatment
+216,368,2022-12-13 14:00:00,Phone Call,No Change,Patient reported good response to treatment
+217,369,2023-10-18 17:00:00,Email Check-in,Stable,Patient reported poor response to treatment
+218,372,2022-08-07 12:00:00,Telehealth,No Change,Patient reported poor response to treatment
+219,373,2023-09-12 16:00:00,Video Call,Stable,Patient reported moderate response to treatment
+220,374,2023-09-05 15:00:00,In-Person Visit,Improved,Patient reported good response to treatment
+221,375,2023-10-10 21:00:00,Email Check-in,Stable,Patient reported good response to treatment
+222,379,2022-12-15 06:00:00,Video Call,Discontinued Treatment,Patient reported good response to treatment
+223,383,2023-09-27 10:00:00,Video Call,No Change,Patient reported poor response to treatment
+224,384,2023-05-01 03:00:00,Phone Call,No Change,Patient reported poor response to treatment
+225,386,2023-09-27 19:00:00,Phone Call,Stable,Patient reported moderate response to treatment
+226,388,2022-07-12 17:00:00,Email Check-in,No Change,Patient reported moderate response to treatment
+227,389,2023-02-19 17:00:00,In-Person Visit,Worsened,Patient reported poor response to treatment
+228,391,2022-03-05 12:00:00,Video Call,Improved,Patient reported good response to treatment
+229,393,2022-10-22 02:00:00,Video Call,Stable,Patient reported moderate response to treatment
+230,394,2023-11-15 08:00:00,Telehealth,Worsened,Patient reported moderate response to treatment
+231,395,2022-01-21 18:00:00,Email Check-in,Improved,Patient reported good response to treatment
+232,397,2022-06-06 06:00:00,Email Check-in,Improved,Patient reported moderate response to treatment
+233,400,2022-07-20 23:00:00,Email Check-in,Adverse Event,Patient reported poor response to treatment
+234,401,2023-05-06 05:00:00,Telehealth,Stable,Patient reported moderate response to treatment
+235,402,2023-02-17 20:00:00,In-Person Visit,Worsened,Patient reported moderate response to treatment
+236,404,2023-07-05 07:00:00,Email Check-in,Worsened,Patient reported moderate response to treatment
+237,405,2023-06-25 19:00:00,Telehealth,Worsened,Patient reported moderate response to treatment
+238,406,2022-12-02 07:00:00,Video Call,Improved,Patient reported good response to treatment
+239,407,2022-06-01 18:00:00,Email Check-in,No Change,Patient reported poor response to treatment
+240,408,2022-09-06 14:00:00,Phone Call,Improved,Patient reported good response to treatment
+241,409,2022-01-14 07:00:00,Video Call,Discontinued Treatment,Patient reported good response to treatment
+242,410,2022-01-20 16:00:00,Phone Call,Stable,Patient reported poor response to treatment
+243,412,2023-06-14 21:00:00,In-Person Visit,Improved,Patient reported moderate response to treatment
+244,414,2023-12-16 18:00:00,Video Call,Discontinued Treatment,Patient reported good response to treatment
+245,415,2023-12-18 21:00:00,Video Call,Improved,Patient reported moderate response to treatment
+246,417,2023-05-10 03:00:00,In-Person Visit,Stable,Patient reported moderate response to treatment
+247,418,2022-09-10 17:00:00,Email Check-in,Discontinued Treatment,Patient reported moderate response to treatment
+248,419,2022-09-11 11:00:00,Email Check-in,Improved,Patient reported good response to treatment
+249,420,2023-10-06 03:00:00,In-Person Visit,Worsened,Patient reported poor response to treatment
+250,423,2022-11-14 19:00:00,In-Person Visit,No Change,Patient reported good response to treatment
+251,425,2023-03-21 11:00:00,In-Person Visit,Adverse Event,Patient reported moderate response to treatment
+252,428,2022-10-24 17:00:00,Phone Call,Worsened,Patient reported poor response to treatment
+253,430,2022-03-11 16:00:00,Phone Call,Improved,Patient reported poor response to treatment
+254,433,2023-11-05 10:00:00,In-Person Visit,Worsened,Patient reported poor response to treatment
+255,437,2022-05-18 17:00:00,Video Call,Worsened,Patient reported good response to treatment
+256,438,2022-05-15 16:00:00,Telehealth,No Change,Patient reported good response to treatment
+257,439,2023-05-23 07:00:00,Video Call,No Change,Patient reported poor response to treatment
+258,440,2023-05-19 14:00:00,Telehealth,Stable,Patient reported good response to treatment
+259,442,2022-04-07 19:00:00,Telehealth,Stable,Patient reported poor response to treatment
+260,446,2023-01-05 10:00:00,Video Call,Improved,Patient reported moderate response to treatment
+261,447,2022-07-26 20:00:00,In-Person Visit,Improved,Patient reported good response to treatment
+262,448,2022-08-05 00:00:00,In-Person Visit,Improved,Patient reported moderate response to treatment
+263,451,2022-04-15 22:00:00,Email Check-in,Improved,Patient reported moderate response to treatment
+264,452,2023-09-29 09:00:00,Phone Call,Worsened,Patient reported moderate response to treatment
+265,453,2023-09-27 18:00:00,Phone Call,Improved,Patient reported moderate response to treatment
+266,457,2023-07-07 22:00:00,In-Person Visit,Improved,Patient reported good response to treatment
+267,458,2022-02-02 19:00:00,Video Call,Improved,Patient reported poor response to treatment
+268,459,2022-06-09 18:00:00,Telehealth,Improved,Patient reported good response to treatment
+269,461,2023-08-02 14:00:00,Phone Call,Improved,Patient reported poor response to treatment
+270,462,2022-07-20 23:00:00,Phone Call,Improved,Patient reported poor response to treatment
+271,463,2022-03-15 01:00:00,Telehealth,Improved,Patient reported good response to treatment
+272,464,2022-03-16 05:00:00,In-Person Visit,Improved,Patient reported poor response to treatment
+273,467,2022-04-02 14:00:00,In-Person Visit,Worsened,Patient reported poor response to treatment
+274,468,2023-01-30 05:00:00,Phone Call,Improved,Patient reported moderate response to treatment
+275,472,2022-01-30 13:00:00,Email Check-in,Improved,Patient reported poor response to treatment
+276,473,2023-03-28 04:00:00,Video Call,Worsened,Patient reported good response to treatment
+277,475,2024-01-02 21:00:00,In-Person Visit,No Change,Patient reported moderate response to treatment
+278,479,2022-04-16 04:00:00,Phone Call,Improved,Patient reported poor response to treatment
+279,480,2023-08-27 03:00:00,Telehealth,No Change,Patient reported poor response to treatment
+280,482,2023-08-09 06:00:00,In-Person Visit,Improved,Patient reported good response to treatment
+281,485,2022-11-28 06:00:00,Email Check-in,Stable,Patient reported moderate response to treatment
+282,486,2022-05-26 08:00:00,In-Person Visit,Stable,Patient reported moderate response to treatment
+283,488,2022-01-10 11:00:00,Email Check-in,Improved,Patient reported poor response to treatment
+284,490,2024-01-04 04:00:00,Video Call,Discontinued Treatment,Patient reported poor response to treatment
+285,491,2024-01-03 02:00:00,Video Call,Improved,Patient reported good response to treatment
+286,492,2022-02-27 01:00:00,Email Check-in,Stable,Patient reported poor response to treatment
+287,493,2022-08-02 22:00:00,Email Check-in,No Change,Patient reported good response to treatment
+288,494,2022-11-05 04:00:00,Video Call,Stable,Patient reported good response to treatment
+289,496,2023-11-14 23:00:00,Video Call,Improved,Patient reported poor response to treatment
+290,498,2022-03-27 03:00:00,Phone Call,Improved,Patient reported poor response to treatment
+291,499,2023-05-16 05:00:00,Video Call,Worsened,Patient reported good response to treatment
+292,500,2022-02-10 11:00:00,In-Person Visit,No Change,Patient reported moderate response to treatment
+293,501,2022-03-03 13:00:00,Telehealth,Improved,Patient reported moderate response to treatment
+294,504,2023-02-10 18:00:00,Video Call,Improved,Patient reported good response to treatment
+295,505,2023-01-22 02:00:00,Video Call,Improved,Patient reported good response to treatment
+296,512,2023-06-12 01:00:00,Email Check-in,Worsened,Patient reported moderate response to treatment
+297,513,2022-10-05 02:00:00,In-Person Visit,Stable,Patient reported good response to treatment
+298,514,2022-09-16 06:00:00,Phone Call,Stable,Patient reported moderate response to treatment
+299,515,2023-02-26 22:00:00,Email Check-in,Improved,Patient reported moderate response to treatment
+300,516,2023-01-14 18:00:00,Email Check-in,Stable,Patient reported good response to treatment
+301,517,2022-11-24 10:00:00,Phone Call,Improved,Patient reported poor response to treatment
+302,518,2023-01-06 09:00:00,Telehealth,Improved,Patient reported good response to treatment
+303,519,2023-01-05 04:00:00,Video Call,Stable,Patient reported moderate response to treatment
+304,520,2022-09-19 07:00:00,In-Person Visit,Discontinued Treatment,Patient reported moderate response to treatment
+305,521,2023-10-31 04:00:00,Video Call,Adverse Event,Patient reported poor response to treatment
+306,523,2022-10-10 14:00:00,Email Check-in,Improved,Patient reported good response to treatment
+307,524,2023-03-15 22:00:00,Video Call,Improved,Patient reported moderate response to treatment
+308,526,2023-11-05 10:00:00,Email Check-in,Improved,Patient reported moderate response to treatment
+309,528,2022-05-27 20:00:00,Phone Call,Stable,Patient reported poor response to treatment
+310,529,2022-10-19 11:00:00,Video Call,Improved,Patient reported moderate response to treatment
+311,530,2022-10-17 04:00:00,In-Person Visit,Stable,Patient reported poor response to treatment
+312,531,2023-03-16 11:00:00,Telehealth,Improved,Patient reported moderate response to treatment
+313,532,2023-02-18 14:00:00,Email Check-in,Improved,Patient reported poor response to treatment
+314,535,2023-09-02 11:00:00,Telehealth,Improved,Patient reported good response to treatment
+315,537,2023-09-29 18:00:00,Email Check-in,Improved,Patient reported good response to treatment
+316,538,2023-08-25 02:00:00,Phone Call,Improved,Patient reported poor response to treatment
+317,539,2023-05-30 17:00:00,In-Person Visit,Improved,Patient reported moderate response to treatment
+318,542,2022-10-07 10:00:00,Phone Call,Worsened,Patient reported good response to treatment
+319,543,2023-01-06 21:00:00,Video Call,Stable,Patient reported moderate response to treatment
+320,545,2023-01-22 23:00:00,In-Person Visit,No Change,Patient reported good response to treatment
+321,546,2023-08-06 23:00:00,Email Check-in,Improved,Patient reported moderate response to treatment
+322,547,2023-06-27 01:00:00,In-Person Visit,Improved,Patient reported moderate response to treatment
+323,548,2022-10-28 04:00:00,Telehealth,Improved,Patient reported moderate response to treatment
+324,551,2023-01-06 04:00:00,Email Check-in,Stable,Patient reported good response to treatment
+325,552,2023-01-12 08:00:00,Telehealth,Stable,Patient reported poor response to treatment
+326,557,2022-07-24 11:00:00,In-Person Visit,Worsened,Patient reported good response to treatment
+327,558,2023-12-05 14:00:00,Video Call,Adverse Event,Patient reported good response to treatment
+328,559,2023-04-24 06:00:00,Telehealth,Stable,Patient reported poor response to treatment
+329,560,2023-05-01 23:00:00,Video Call,Improved,Patient reported poor response to treatment
+330,561,2022-10-10 23:00:00,Telehealth,Improved,Patient reported poor response to treatment
+331,562,2022-10-01 17:00:00,Phone Call,Improved,Patient reported good response to treatment
+332,566,2023-08-30 02:00:00,Telehealth,Worsened,Patient reported poor response to treatment
+333,569,2023-05-11 00:00:00,Email Check-in,Improved,Patient reported moderate response to treatment
+334,570,2023-05-13 15:00:00,In-Person Visit,Worsened,Patient reported moderate response to treatment
+335,572,2022-05-09 09:00:00,In-Person Visit,Improved,Patient reported poor response to treatment
+336,574,2023-02-22 02:00:00,Video Call,Stable,Patient reported poor response to treatment
+337,575,2022-08-10 15:00:00,Video Call,Improved,Patient reported good response to treatment
+338,576,2023-04-11 11:00:00,In-Person Visit,Stable,Patient reported moderate response to treatment
+339,577,2023-09-26 11:00:00,Email Check-in,No Change,Patient reported moderate response to treatment
+340,578,2023-04-23 12:00:00,In-Person Visit,Improved,Patient reported good response to treatment
+341,579,2023-05-11 23:00:00,Video Call,Improved,Patient reported moderate response to treatment
+342,581,2022-08-19 00:00:00,Telehealth,Improved,Patient reported poor response to treatment
+343,582,2023-08-09 03:00:00,Phone Call,No Change,Patient reported poor response to treatment
+344,583,2022-06-04 09:00:00,Phone Call,Stable,Patient reported moderate response to treatment
+345,584,2023-02-18 00:00:00,Telehealth,Improved,Patient reported moderate response to treatment
+346,585,2023-02-18 11:00:00,Telehealth,Stable,Patient reported poor response to treatment
+347,588,2022-05-13 01:00:00,Telehealth,Discontinued Treatment,Patient reported poor response to treatment
+348,590,2024-01-15 00:00:00,In-Person Visit,Improved,Patient reported moderate response to treatment
+349,591,2022-04-10 05:00:00,Email Check-in,Worsened,Patient reported good response to treatment
+350,592,2022-08-21 09:00:00,Telehealth,Adverse Event,Patient reported moderate response to treatment
+351,594,2023-05-11 01:00:00,Telehealth,Improved,Patient reported moderate response to treatment
+352,595,2022-07-07 13:00:00,Email Check-in,Improved,Patient reported good response to treatment
+353,597,2023-11-20 12:00:00,Video Call,Improved,Patient reported good response to treatment
+354,598,2022-12-02 20:00:00,Telehealth,Stable,Patient reported poor response to treatment
+355,599,2023-05-04 16:00:00,Email Check-in,Discontinued Treatment,Patient reported moderate response to treatment
+356,600,2023-05-05 15:00:00,Video Call,Improved,Patient reported good response to treatment
+357,601,2022-10-04 21:00:00,Email Check-in,Improved,Patient reported poor response to treatment
+358,603,2023-02-25 03:00:00,Email Check-in,Stable,Patient reported moderate response to treatment
+359,605,2023-06-27 06:00:00,In-Person Visit,No Change,Patient reported moderate response to treatment
+360,606,2022-10-18 02:00:00,Video Call,Stable,Patient reported poor response to treatment
+361,607,2023-09-28 08:00:00,Video Call,Improved,Patient reported poor response to treatment
+362,608,2022-12-19 23:00:00,In-Person Visit,Stable,Patient reported moderate response to treatment
+363,609,2022-12-13 14:00:00,Telehealth,Worsened,Patient reported good response to treatment
+364,610,2023-04-12 21:00:00,In-Person Visit,Stable,Patient reported moderate response to treatment
+365,611,2022-06-30 16:00:00,Phone Call,Adverse Event,Patient reported moderate response to treatment
+366,612,2022-07-11 18:00:00,Email Check-in,Worsened,Patient reported poor response to treatment
+367,614,2022-02-27 15:00:00,In-Person Visit,Stable,Patient reported good response to treatment
+368,615,2022-11-13 22:00:00,Telehealth,Stable,Patient reported moderate response to treatment
+369,616,2023-02-02 03:00:00,Telehealth,Adverse Event,Patient reported poor response to treatment
+370,620,2023-05-27 23:00:00,Video Call,Discontinued Treatment,Patient reported good response to treatment
+371,621,2023-10-16 23:00:00,In-Person Visit,Stable,Patient reported poor response to treatment
+372,622,2023-08-27 22:00:00,Phone Call,Improved,Patient reported poor response to treatment
+373,623,2022-10-09 18:00:00,Email Check-in,Stable,Patient reported good response to treatment
+374,625,2022-02-27 02:00:00,In-Person Visit,Adverse Event,Patient reported poor response to treatment
+375,630,2022-07-05 17:00:00,In-Person Visit,Improved,Patient reported moderate response to treatment
+376,631,2022-12-20 20:00:00,Video Call,Discontinued Treatment,Patient reported poor response to treatment
+377,632,2022-12-05 21:00:00,In-Person Visit,Improved,Patient reported poor response to treatment
+378,635,2022-11-03 04:00:00,Email Check-in,Stable,Patient reported poor response to treatment
+379,636,2022-07-13 00:00:00,Telehealth,Improved,Patient reported good response to treatment
+380,639,2023-11-07 18:00:00,In-Person Visit,No Change,Patient reported moderate response to treatment
+381,640,2022-07-24 23:00:00,In-Person Visit,Improved,Patient reported moderate response to treatment
+382,641,2022-08-01 05:00:00,Telehealth,No Change,Patient reported moderate response to treatment
+383,643,2023-05-13 04:00:00,Telehealth,Improved,Patient reported good response to treatment
+384,649,2022-09-11 18:00:00,Telehealth,Improved,Patient reported good response to treatment
+385,651,2022-03-09 04:00:00,In-Person Visit,Improved,Patient reported good response to treatment
+386,652,2023-01-25 04:00:00,In-Person Visit,Improved,Patient reported good response to treatment
+387,653,2023-09-16 17:00:00,Email Check-in,Improved,Patient reported poor response to treatment
+388,654,2023-06-01 08:00:00,Email Check-in,Worsened,Patient reported moderate response to treatment
+389,655,2023-05-31 08:00:00,Phone Call,Discontinued Treatment,Patient reported good response to treatment
+390,656,2022-08-07 15:00:00,Phone Call,Improved,Patient reported poor response to treatment
+391,657,2022-07-06 15:00:00,In-Person Visit,Improved,Patient reported good response to treatment
+392,659,2023-12-17 14:00:00,Telehealth,Stable,Patient reported moderate response to treatment
+393,660,2022-05-01 14:00:00,In-Person Visit,Improved,Patient reported good response to treatment
+394,662,2023-02-03 20:00:00,In-Person Visit,No Change,Patient reported good response to treatment
+395,665,2022-06-28 04:00:00,Video Call,Improved,Patient reported good response to treatment
+396,666,2022-06-25 22:00:00,Phone Call,Stable,Patient reported poor response to treatment
+397,667,2023-06-13 03:00:00,In-Person Visit,Improved,Patient reported moderate response to treatment
+398,669,2022-09-16 06:00:00,Email Check-in,Adverse Event,Patient reported poor response to treatment
+399,670,2022-10-30 05:00:00,Email Check-in,Improved,Patient reported good response to treatment
+400,671,2023-11-23 04:00:00,Email Check-in,Worsened,Patient reported moderate response to treatment
+401,676,2023-11-18 19:00:00,Telehealth,Worsened,Patient reported moderate response to treatment
+402,678,2023-06-14 04:00:00,In-Person Visit,Stable,Patient reported good response to treatment
+403,679,2023-06-07 17:00:00,Phone Call,Improved,Patient reported poor response to treatment
+404,680,2022-12-08 08:00:00,Video Call,Improved,Patient reported good response to treatment
+405,681,2023-05-30 08:00:00,Video Call,No Change,Patient reported moderate response to treatment
+406,684,2023-05-08 09:00:00,Video Call,Improved,Patient reported good response to treatment
+407,686,2023-12-07 17:00:00,In-Person Visit,No Change,Patient reported poor response to treatment
+408,687,2023-10-26 04:00:00,Video Call,Discontinued Treatment,Patient reported poor response to treatment
+409,689,2022-07-29 07:00:00,Email Check-in,Improved,Patient reported moderate response to treatment
+410,690,2022-02-17 08:00:00,Email Check-in,Improved,Patient reported moderate response to treatment
+411,691,2023-10-13 14:00:00,In-Person Visit,Stable,Patient reported good response to treatment
+412,692,2022-01-25 08:00:00,Phone Call,No Change,Patient reported moderate response to treatment
+413,693,2023-10-20 07:00:00,In-Person Visit,Improved,Patient reported good response to treatment
+414,695,2023-08-28 09:00:00,Phone Call,Improved,Patient reported poor response to treatment
+415,696,2022-07-02 21:00:00,Email Check-in,Stable,Patient reported moderate response to treatment
+416,697,2023-12-25 01:00:00,Phone Call,Improved,Patient reported good response to treatment
+417,702,2022-04-03 02:00:00,Phone Call,Worsened,Patient reported moderate response to treatment
+418,705,2024-01-21 13:00:00,In-Person Visit,Improved,Patient reported moderate response to treatment
+419,707,2022-06-11 00:00:00,Email Check-in,No Change,Patient reported moderate response to treatment
+420,708,2022-03-19 23:00:00,Email Check-in,No Change,Patient reported good response to treatment
+421,709,2023-06-17 15:00:00,Email Check-in,No Change,Patient reported poor response to treatment
+422,710,2023-10-07 12:00:00,Telehealth,Improved,Patient reported moderate response to treatment
+423,716,2023-09-06 09:00:00,In-Person Visit,Improved,Patient reported good response to treatment
+424,718,2022-10-27 03:00:00,Video Call,Adverse Event,Patient reported good response to treatment
+425,719,2022-10-16 05:00:00,In-Person Visit,No Change,Patient reported moderate response to treatment
+426,721,2022-06-23 20:00:00,Video Call,Stable,Patient reported poor response to treatment
+427,722,2022-07-07 03:00:00,Phone Call,Improved,Patient reported good response to treatment
+428,724,2023-05-06 04:00:00,Video Call,Improved,Patient reported good response to treatment
+429,726,2022-07-17 08:00:00,Phone Call,Improved,Patient reported moderate response to treatment
+430,727,2022-07-04 02:00:00,Email Check-in,Stable,Patient reported poor response to treatment
+431,728,2023-03-29 08:00:00,Telehealth,No Change,Patient reported poor response to treatment
+432,729,2022-07-06 13:00:00,Video Call,Stable,Patient reported poor response to treatment
+433,730,2022-07-02 19:00:00,Phone Call,Stable,Patient reported poor response to treatment
+434,731,2022-06-14 09:00:00,Phone Call,No Change,Patient reported moderate response to treatment
+435,735,2023-06-05 17:00:00,In-Person Visit,Improved,Patient reported good response to treatment
+436,737,2023-09-05 16:00:00,Phone Call,Stable,Patient reported good response to treatment
+437,738,2023-08-23 07:00:00,Telehealth,Discontinued Treatment,Patient reported poor response to treatment
+438,739,2023-08-08 07:00:00,In-Person Visit,Stable,Patient reported moderate response to treatment
+439,741,2022-09-10 06:00:00,Email Check-in,Improved,Patient reported good response to treatment
+440,742,2022-12-16 20:00:00,Video Call,Improved,Patient reported moderate response to treatment
+441,747,2023-07-21 04:00:00,In-Person Visit,Improved,Patient reported moderate response to treatment
+442,748,2023-09-16 09:00:00,Email Check-in,Stable,Patient reported moderate response to treatment
+443,749,2022-09-10 02:00:00,Telehealth,Adverse Event,Patient reported poor response to treatment
+444,750,2022-09-12 22:00:00,Telehealth,Improved,Patient reported moderate response to treatment
+445,753,2024-01-12 07:00:00,Phone Call,Improved,Patient reported poor response to treatment
+446,754,2024-01-08 22:00:00,Telehealth,Improved,Patient reported good response to treatment
+447,755,2023-04-24 10:00:00,Telehealth,Improved,Patient reported good response to treatment
+448,756,2023-04-19 09:00:00,Telehealth,Stable,Patient reported moderate response to treatment
+449,762,2023-10-24 05:00:00,Telehealth,Improved,Patient reported good response to treatment
+450,764,2022-07-22 23:00:00,Phone Call,Adverse Event,Patient reported moderate response to treatment
+451,765,2023-05-06 18:00:00,Phone Call,Improved,Patient reported poor response to treatment
+452,766,2023-08-06 05:00:00,Telehealth,Improved,Patient reported poor response to treatment
+453,768,2023-06-28 07:00:00,Email Check-in,Improved,Patient reported poor response to treatment
+454,770,2022-10-05 23:00:00,Video Call,Worsened,Patient reported good response to treatment
+455,771,2023-09-17 17:00:00,Video Call,Improved,Patient reported good response to treatment
+456,774,2023-08-07 20:00:00,Email Check-in,Adverse Event,Patient reported poor response to treatment
+457,775,2023-01-12 10:00:00,Video Call,Stable,Patient reported moderate response to treatment
+458,776,2023-01-16 00:00:00,Video Call,Improved,Patient reported poor response to treatment
+459,780,2023-03-22 14:00:00,In-Person Visit,Discontinued Treatment,Patient reported moderate response to treatment
+460,783,2024-01-13 20:00:00,Phone Call,No Change,Patient reported moderate response to treatment
+461,785,2022-11-07 00:00:00,Phone Call,Improved,Patient reported good response to treatment
+462,789,2022-05-14 14:00:00,Telehealth,Stable,Patient reported poor response to treatment
+463,790,2023-03-26 20:00:00,Video Call,Worsened,Patient reported good response to treatment
+464,792,2022-09-20 09:00:00,Video Call,Stable,Patient reported moderate response to treatment
+465,793,2023-11-25 14:00:00,In-Person Visit,Improved,Patient reported good response to treatment
+466,794,2022-03-08 01:00:00,Phone Call,Stable,Patient reported poor response to treatment
+467,795,2023-09-17 12:00:00,Video Call,Improved,Patient reported good response to treatment
+468,797,2022-04-27 14:00:00,Phone Call,Improved,Patient reported good response to treatment
+469,798,2023-03-15 07:00:00,In-Person Visit,Improved,Patient reported poor response to treatment
+470,799,2022-12-04 11:00:00,Telehealth,Worsened,Patient reported moderate response to treatment
+471,802,2023-02-18 15:00:00,Phone Call,Improved,Patient reported moderate response to treatment
+472,804,2022-06-15 20:00:00,Phone Call,Stable,Patient reported moderate response to treatment
+473,805,2023-10-06 00:00:00,Email Check-in,Worsened,Patient reported moderate response to treatment
+474,806,2022-10-04 14:00:00,Video Call,Improved,Patient reported good response to treatment
+475,807,2023-02-07 18:00:00,Telehealth,Improved,Patient reported poor response to treatment
+476,810,2022-02-15 20:00:00,Phone Call,Improved,Patient reported moderate response to treatment
+477,813,2023-08-31 15:00:00,Telehealth,Improved,Patient reported poor response to treatment
+478,814,2022-09-13 02:00:00,Telehealth,Improved,Patient reported good response to treatment
+479,817,2022-10-21 22:00:00,Email Check-in,Improved,Patient reported good response to treatment
+480,819,2023-08-01 10:00:00,Video Call,Improved,Patient reported good response to treatment
+481,820,2022-04-14 11:00:00,Telehealth,Stable,Patient reported moderate response to treatment
+482,822,2023-03-27 05:00:00,Video Call,Stable,Patient reported poor response to treatment
+483,824,2022-09-29 15:00:00,Telehealth,Stable,Patient reported moderate response to treatment
+484,825,2022-11-14 05:00:00,Video Call,Improved,Patient reported poor response to treatment
+485,827,2022-04-23 15:00:00,In-Person Visit,Improved,Patient reported moderate response to treatment
+486,831,2023-11-22 11:00:00,Phone Call,Improved,Patient reported poor response to treatment
+487,832,2022-06-06 06:00:00,Email Check-in,Worsened,Patient reported good response to treatment
+488,835,2023-01-15 04:00:00,Video Call,Improved,Patient reported moderate response to treatment
+489,839,2023-05-14 07:00:00,In-Person Visit,Improved,Patient reported moderate response to treatment
+490,840,2022-12-24 17:00:00,Video Call,Discontinued Treatment,Patient reported moderate response to treatment
+491,843,2022-08-28 21:00:00,Video Call,Worsened,Patient reported good response to treatment
+492,844,2023-11-08 04:00:00,Phone Call,Stable,Patient reported poor response to treatment
+493,845,2023-12-25 08:00:00,Phone Call,No Change,Patient reported moderate response to treatment
+494,847,2023-04-15 16:00:00,In-Person Visit,Improved,Patient reported poor response to treatment
+495,848,2022-06-15 10:00:00,Phone Call,Worsened,Patient reported poor response to treatment
+496,852,2022-02-10 08:00:00,Phone Call,Adverse Event,Patient reported good response to treatment
+497,853,2023-01-15 07:00:00,Phone Call,Stable,Patient reported moderate response to treatment
+498,854,2023-10-20 12:00:00,Phone Call,Stable,Patient reported poor response to treatment
+499,857,2022-05-30 10:00:00,Telehealth,Discontinued Treatment,Patient reported good response to treatment
+500,858,2023-06-29 06:00:00,Telehealth,Discontinued Treatment,Patient reported good response to treatment
+501,859,2023-05-19 18:00:00,In-Person Visit,No Change,Patient reported moderate response to treatment
+502,860,2023-05-08 16:00:00,In-Person Visit,Improved,Patient reported good response to treatment
+503,861,2023-10-08 15:00:00,Telehealth,Improved,Patient reported good response to treatment
+504,862,2023-09-28 00:00:00,Email Check-in,Stable,Patient reported poor response to treatment
+505,863,2022-05-31 21:00:00,Telehealth,Improved,Patient reported moderate response to treatment
+506,866,2022-07-06 07:00:00,In-Person Visit,Improved,Patient reported good response to treatment
+507,868,2023-07-23 00:00:00,In-Person Visit,Adverse Event,Patient reported poor response to treatment
+508,869,2023-07-04 07:00:00,Phone Call,Stable,Patient reported poor response to treatment
+509,870,2022-05-13 15:00:00,Phone Call,Worsened,Patient reported good response to treatment
+510,871,2022-05-12 05:00:00,Video Call,Adverse Event,Patient reported moderate response to treatment
+511,872,2023-01-04 08:00:00,Phone Call,Improved,Patient reported good response to treatment
+512,873,2023-05-24 15:00:00,Email Check-in,Improved,Patient reported good response to treatment
+513,876,2022-12-08 16:00:00,Telehealth,Improved,Patient reported good response to treatment
+514,877,2022-03-24 22:00:00,In-Person Visit,Stable,Patient reported poor response to treatment
+515,878,2022-06-13 06:00:00,Telehealth,Improved,Patient reported good response to treatment
+516,879,2022-02-10 21:00:00,Phone Call,Improved,Patient reported good response to treatment
+517,880,2022-01-17 05:00:00,In-Person Visit,No Change,Patient reported moderate response to treatment
+518,882,2023-03-13 21:00:00,Telehealth,Stable,Patient reported poor response to treatment
+519,884,2022-05-31 13:00:00,In-Person Visit,Stable,Patient reported moderate response to treatment
+520,885,2022-04-17 04:00:00,Email Check-in,Stable,Patient reported poor response to treatment
+521,886,2022-07-01 11:00:00,Email Check-in,Improved,Patient reported poor response to treatment
+522,887,2022-07-15 01:00:00,Video Call,Stable,Patient reported good response to treatment
+523,888,2023-04-09 22:00:00,In-Person Visit,Stable,Patient reported poor response to treatment
+524,889,2022-12-10 17:00:00,Telehealth,Stable,Patient reported moderate response to treatment
+525,891,2023-05-27 00:00:00,Video Call,Stable,Patient reported moderate response to treatment
+526,892,2023-11-07 16:00:00,Email Check-in,Improved,Patient reported poor response to treatment
+527,893,2023-11-12 02:00:00,Email Check-in,Improved,Patient reported moderate response to treatment
+528,894,2022-08-28 03:00:00,Phone Call,Adverse Event,Patient reported good response to treatment
+529,895,2022-03-17 12:00:00,Phone Call,Stable,Patient reported good response to treatment
+530,899,2022-10-18 15:00:00,Phone Call,Worsened,Patient reported good response to treatment
+531,900,2023-11-10 21:00:00,In-Person Visit,Stable,Patient reported poor response to treatment
+532,901,2023-11-10 06:00:00,Email Check-in,Improved,Patient reported good response to treatment
+533,902,2023-04-07 02:00:00,Telehealth,Worsened,Patient reported poor response to treatment
+534,903,2022-12-21 15:00:00,Telehealth,Stable,Patient reported moderate response to treatment
+535,904,2022-07-18 23:00:00,Video Call,Stable,Patient reported poor response to treatment
+536,905,2023-03-08 00:00:00,Video Call,Stable,Patient reported good response to treatment
+537,907,2023-03-01 19:00:00,Telehealth,Worsened,Patient reported moderate response to treatment
+538,908,2023-09-20 06:00:00,In-Person Visit,Stable,Patient reported good response to treatment
+539,909,2022-12-08 18:00:00,Telehealth,Adverse Event,Patient reported poor response to treatment
+540,910,2023-05-25 17:00:00,Email Check-in,Improved,Patient reported good response to treatment
+541,911,2023-06-11 17:00:00,Email Check-in,No Change,Patient reported good response to treatment
+542,912,2023-04-10 14:00:00,Video Call,Stable,Patient reported poor response to treatment
+543,917,2023-08-08 23:00:00,In-Person Visit,Stable,Patient reported poor response to treatment
+544,918,2022-10-07 05:00:00,Phone Call,Discontinued Treatment,Patient reported poor response to treatment
+545,919,2022-02-08 05:00:00,In-Person Visit,Stable,Patient reported poor response to treatment
+546,920,2022-12-21 15:00:00,In-Person Visit,Improved,Patient reported good response to treatment
+547,921,2023-10-07 03:00:00,Video Call,Improved,Patient reported poor response to treatment
+548,924,2022-06-27 09:00:00,Email Check-in,Improved,Patient reported good response to treatment
+549,927,2022-06-01 15:00:00,Video Call,Stable,Patient reported moderate response to treatment
+550,928,2023-04-05 20:00:00,Video Call,Improved,Patient reported poor response to treatment
+551,930,2023-08-14 01:00:00,Telehealth,Improved,Patient reported poor response to treatment
+552,932,2023-04-21 13:00:00,Email Check-in,Stable,Patient reported good response to treatment
+553,933,2022-05-07 12:00:00,Telehealth,Adverse Event,Patient reported moderate response to treatment
+554,934,2022-11-09 06:00:00,In-Person Visit,Worsened,Patient reported good response to treatment
+555,937,2023-10-25 15:00:00,Phone Call,Worsened,Patient reported good response to treatment
+556,938,2023-10-20 17:00:00,Email Check-in,Stable,Patient reported poor response to treatment
+557,939,2022-11-27 03:00:00,Telehealth,Worsened,Patient reported moderate response to treatment
+558,940,2023-08-05 18:00:00,Phone Call,No Change,Patient reported poor response to treatment
+559,942,2023-06-13 22:00:00,Phone Call,Improved,Patient reported poor response to treatment
+560,944,2022-10-13 16:00:00,Email Check-in,No Change,Patient reported moderate response to treatment
+561,945,2022-09-27 14:00:00,Phone Call,Stable,Patient reported good response to treatment
+562,946,2022-03-31 10:00:00,Email Check-in,Stable,Patient reported poor response to treatment
+563,947,2023-08-14 01:00:00,Email Check-in,Stable,Patient reported poor response to treatment
+564,948,2022-09-09 23:00:00,Video Call,Stable,Patient reported good response to treatment
+565,950,2023-05-04 16:00:00,In-Person Visit,No Change,Patient reported moderate response to treatment
+566,952,2022-07-21 15:00:00,Email Check-in,Improved,Patient reported good response to treatment
+567,953,2023-11-05 23:00:00,Video Call,Improved,Patient reported moderate response to treatment
+568,955,2022-07-14 13:00:00,Video Call,Improved,Patient reported poor response to treatment
+569,957,2023-09-04 20:00:00,Email Check-in,Improved,Patient reported poor response to treatment
+570,959,2023-01-29 04:00:00,Telehealth,Improved,Patient reported moderate response to treatment
+571,960,2022-04-09 17:00:00,Video Call,No Change,Patient reported poor response to treatment
+572,966,2022-05-24 01:00:00,Telehealth,Improved,Patient reported moderate response to treatment
+573,967,2022-03-07 10:00:00,Email Check-in,Improved,Patient reported poor response to treatment
+574,968,2022-03-07 16:00:00,Phone Call,Improved,Patient reported poor response to treatment
+575,971,2023-11-14 04:00:00,Email Check-in,Adverse Event,Patient reported good response to treatment
+576,973,2022-05-27 01:00:00,Phone Call,Worsened,Patient reported good response to treatment
+577,974,2023-10-11 17:00:00,Phone Call,Improved,Patient reported good response to treatment
+578,976,2022-01-20 20:00:00,Phone Call,Stable,Patient reported moderate response to treatment
+579,977,2023-12-25 12:00:00,Video Call,Stable,Patient reported moderate response to treatment
+580,980,2023-09-17 10:00:00,Telehealth,Discontinued Treatment,Patient reported poor response to treatment
+581,982,2023-08-29 08:00:00,Email Check-in,Stable,Patient reported poor response to treatment
+582,983,2022-05-19 15:00:00,Phone Call,Improved,Patient reported good response to treatment
+583,985,2022-04-23 19:00:00,Video Call,Improved,Patient reported moderate response to treatment
+584,986,2022-05-02 18:00:00,Email Check-in,Improved,Patient reported good response to treatment
+585,987,2023-10-31 19:00:00,Telehealth,Stable,Patient reported moderate response to treatment
+586,988,2023-03-14 12:00:00,Video Call,Improved,Patient reported poor response to treatment
+587,989,2023-10-30 18:00:00,Phone Call,Improved,Patient reported good response to treatment
+588,990,2023-11-10 08:00:00,Telehealth,Adverse Event,Patient reported good response to treatment
+589,991,2023-02-12 04:00:00,Telehealth,No Change,Patient reported good response to treatment
+590,992,2023-08-09 06:00:00,Phone Call,Improved,Patient reported poor response to treatment
+591,993,2022-08-15 11:00:00,In-Person Visit,Stable,Patient reported moderate response to treatment
+592,994,2023-01-16 20:00:00,Email Check-in,Improved,Patient reported poor response to treatment
+593,997,2023-05-13 09:00:00,Video Call,Improved,Patient reported good response to treatment
+594,998,2023-08-20 16:00:00,Phone Call,Improved,Patient reported poor response to treatment
+595,1002,2023-07-10 08:00:00,Video Call,Stable,Patient reported poor response to treatment
+596,1005,2023-01-16 21:00:00,Email Check-in,Improved,Patient reported good response to treatment
+597,1009,2022-11-12 02:00:00,Video Call,No Change,Patient reported moderate response to treatment
+598,1012,2023-11-28 00:00:00,In-Person Visit,Worsened,Patient reported good response to treatment
+599,1015,2023-01-15 10:00:00,Email Check-in,Worsened,Patient reported poor response to treatment
+600,1016,2023-01-16 23:00:00,Phone Call,Stable,Patient reported poor response to treatment
+601,1017,2023-08-22 10:00:00,Telehealth,Improved,Patient reported good response to treatment
+602,1018,2022-07-09 00:00:00,Video Call,Stable,Patient reported poor response to treatment
+603,1019,2022-08-06 03:00:00,In-Person Visit,Improved,Patient reported poor response to treatment
+604,1021,2022-08-03 09:00:00,Video Call,Improved,Patient reported poor response to treatment
+605,1024,2022-06-17 21:00:00,Email Check-in,No Change,Patient reported poor response to treatment
+606,1025,2023-04-08 01:00:00,Phone Call,Stable,Patient reported good response to treatment
+607,1026,2022-02-14 20:00:00,In-Person Visit,Stable,Patient reported good response to treatment
+608,1027,2022-10-31 04:00:00,In-Person Visit,Improved,Patient reported poor response to treatment
+609,1029,2022-03-12 19:00:00,In-Person Visit,Stable,Patient reported moderate response to treatment
+610,1033,2023-02-18 20:00:00,Email Check-in,Stable,Patient reported moderate response to treatment
+611,1034,2023-02-08 03:00:00,Email Check-in,Stable,Patient reported poor response to treatment
+612,1035,2023-11-14 22:00:00,Phone Call,Stable,Patient reported moderate response to treatment
+613,1036,2023-11-23 23:00:00,Email Check-in,Stable,Patient reported good response to treatment
+614,1037,2023-05-29 04:00:00,In-Person Visit,No Change,Patient reported good response to treatment
+615,1040,2022-02-07 21:00:00,Telehealth,Improved,Patient reported good response to treatment
+616,1041,2023-07-29 15:00:00,Video Call,Improved,Patient reported moderate response to treatment
+617,1042,2023-08-09 23:00:00,Video Call,Improved,Patient reported poor response to treatment
+618,1043,2023-07-07 06:00:00,Video Call,Stable,Patient reported moderate response to treatment
+619,1044,2022-02-18 13:00:00,Telehealth,Improved,Patient reported moderate response to treatment
+620,1045,2023-02-23 11:00:00,Telehealth,Worsened,Patient reported good response to treatment
+621,1046,2023-03-04 07:00:00,Email Check-in,Improved,Patient reported moderate response to treatment
+622,1048,2023-07-22 11:00:00,In-Person Visit,No Change,Patient reported good response to treatment
+623,1050,2022-12-26 03:00:00,In-Person Visit,Improved,Patient reported poor response to treatment
+624,1053,2023-02-24 20:00:00,Telehealth,No Change,Patient reported poor response to treatment
+625,1054,2023-07-15 07:00:00,Email Check-in,Improved,Patient reported moderate response to treatment
+626,1055,2022-05-11 23:00:00,In-Person Visit,Improved,Patient reported good response to treatment
+627,1058,2023-12-09 09:00:00,Telehealth,Improved,Patient reported moderate response to treatment
+628,1062,2023-10-03 21:00:00,Phone Call,Stable,Patient reported good response to treatment
+629,1063,2023-08-27 19:00:00,Phone Call,Adverse Event,Patient reported good response to treatment
+630,1065,2023-05-03 15:00:00,Video Call,Adverse Event,Patient reported good response to treatment
+631,1067,2023-03-26 22:00:00,Telehealth,Improved,Patient reported good response to treatment
+632,1068,2023-03-20 01:00:00,Email Check-in,Improved,Patient reported good response to treatment
+633,1069,2023-10-26 19:00:00,Phone Call,Adverse Event,Patient reported poor response to treatment
+634,1070,2023-07-24 10:00:00,Video Call,Stable,Patient reported good response to treatment
+635,1072,2023-05-23 12:00:00,Email Check-in,Stable,Patient reported moderate response to treatment
+636,1073,2023-12-19 00:00:00,In-Person Visit,Improved,Patient reported poor response to treatment
+637,1076,2023-04-13 14:00:00,Email Check-in,Improved,Patient reported poor response to treatment
+638,1078,2023-06-09 04:00:00,Email Check-in,Stable,Patient reported poor response to treatment
+639,1080,2022-08-19 16:00:00,In-Person Visit,No Change,Patient reported poor response to treatment
+640,1084,2022-12-28 15:00:00,In-Person Visit,Stable,Patient reported good response to treatment
+641,1085,2022-04-23 13:00:00,Video Call,Improved,Patient reported poor response to treatment
+642,1086,2022-04-02 11:00:00,Email Check-in,Worsened,Patient reported poor response to treatment
+643,1087,2023-08-21 07:00:00,Email Check-in,No Change,Patient reported poor response to treatment
+644,1088,2023-12-21 14:00:00,In-Person Visit,Worsened,Patient reported moderate response to treatment
+645,1089,2022-03-05 14:00:00,Telehealth,Discontinued Treatment,Patient reported moderate response to treatment
+646,1090,2022-09-12 01:00:00,Phone Call,Stable,Patient reported poor response to treatment
+647,1091,2023-03-28 21:00:00,Telehealth,No Change,Patient reported good response to treatment
+648,1092,2022-08-24 08:00:00,Email Check-in,Improved,Patient reported moderate response to treatment
+649,1094,2022-02-24 19:00:00,In-Person Visit,Stable,Patient reported poor response to treatment
+650,1095,2023-08-21 23:00:00,Telehealth,Improved,Patient reported good response to treatment
+651,1096,2022-04-26 02:00:00,Phone Call,Improved,Patient reported good response to treatment
+652,1097,2023-09-02 22:00:00,Video Call,Improved,Patient reported poor response to treatment
+653,1100,2022-08-16 21:00:00,Email Check-in,Worsened,Patient reported moderate response to treatment
+654,1102,2022-08-29 21:00:00,Email Check-in,Improved,Patient reported good response to treatment
+655,1104,2022-10-07 00:00:00,Email Check-in,No Change,Patient reported good response to treatment
+656,1105,2022-09-19 20:00:00,Email Check-in,Worsened,Patient reported moderate response to treatment
+657,1110,2023-03-20 17:00:00,Video Call,Improved,Patient reported poor response to treatment
+658,1111,2022-03-27 12:00:00,Phone Call,Worsened,Patient reported moderate response to treatment
+659,1112,2024-01-02 22:00:00,Phone Call,Discontinued Treatment,Patient reported moderate response to treatment
+660,1113,2023-05-10 05:00:00,Email Check-in,Stable,Patient reported poor response to treatment
+661,1114,2022-12-01 06:00:00,In-Person Visit,Improved,Patient reported poor response to treatment
+662,1117,2023-01-12 01:00:00,Email Check-in,Stable,Patient reported good response to treatment
+663,1119,2022-06-06 08:00:00,In-Person Visit,Improved,Patient reported poor response to treatment
+664,1120,2022-07-12 14:00:00,In-Person Visit,Stable,Patient reported moderate response to treatment
+665,1123,2022-11-25 12:00:00,Telehealth,Discontinued Treatment,Patient reported good response to treatment
+666,1124,2022-11-25 02:00:00,Email Check-in,Stable,Patient reported moderate response to treatment
+667,1125,2022-05-10 00:00:00,Telehealth,No Change,Patient reported moderate response to treatment
+668,1126,2024-01-09 21:00:00,Telehealth,Adverse Event,Patient reported good response to treatment
+669,1129,2022-06-26 16:00:00,Video Call,Improved,Patient reported moderate response to treatment
+670,1130,2023-09-30 15:00:00,Phone Call,Worsened,Patient reported moderate response to treatment
+671,1132,2022-09-05 13:00:00,Phone Call,Improved,Patient reported moderate response to treatment
+672,1133,2022-03-04 01:00:00,Email Check-in,Improved,Patient reported poor response to treatment
+673,1135,2022-04-19 22:00:00,Phone Call,Improved,Patient reported good response to treatment
+674,1136,2023-08-20 17:00:00,Email Check-in,No Change,Patient reported good response to treatment
+675,1137,2022-07-13 12:00:00,Phone Call,Stable,Patient reported good response to treatment
+676,1138,2023-10-14 16:00:00,Phone Call,Improved,Patient reported poor response to treatment
+677,1139,2023-05-24 03:00:00,Telehealth,Improved,Patient reported poor response to treatment
+678,1141,2023-02-01 20:00:00,Video Call,Stable,Patient reported poor response to treatment
+679,1142,2024-01-27 01:00:00,Email Check-in,Improved,Patient reported good response to treatment
+680,1144,2023-03-27 07:00:00,Email Check-in,Discontinued Treatment,Patient reported poor response to treatment
+681,1145,2023-03-23 02:00:00,Video Call,Adverse Event,Patient reported good response to treatment
+682,1146,2023-08-22 09:00:00,Email Check-in,Improved,Patient reported poor response to treatment
+683,1147,2022-07-21 06:00:00,Telehealth,Stable,Patient reported good response to treatment
+684,1148,2023-04-03 15:00:00,Email Check-in,Improved,Patient reported good response to treatment
+685,1149,2023-02-21 14:00:00,Telehealth,No Change,Patient reported good response to treatment
+686,1150,2022-04-20 18:00:00,Video Call,Stable,Patient reported moderate response to treatment
+687,1153,2023-06-24 21:00:00,In-Person Visit,Worsened,Patient reported poor response to treatment
+688,1154,2023-06-04 09:00:00,Telehealth,Stable,Patient reported good response to treatment
+689,1155,2023-10-17 19:00:00,Telehealth,Adverse Event,Patient reported moderate response to treatment
+690,1156,2023-10-20 15:00:00,Email Check-in,Improved,Patient reported moderate response to treatment
+691,1159,2022-03-21 04:00:00,Telehealth,Improved,Patient reported moderate response to treatment
+692,1160,2022-10-16 22:00:00,Phone Call,Adverse Event,Patient reported moderate response to treatment
+693,1161,2022-08-17 18:00:00,Telehealth,Improved,Patient reported good response to treatment
+694,1163,2023-10-13 04:00:00,In-Person Visit,Improved,Patient reported poor response to treatment
+695,1165,2022-11-18 06:00:00,Phone Call,Improved,Patient reported moderate response to treatment
+696,1166,2023-10-30 18:00:00,Telehealth,Worsened,Patient reported poor response to treatment
+697,1167,2023-09-20 06:00:00,Phone Call,Discontinued Treatment,Patient reported moderate response to treatment
+698,1171,2023-12-15 09:00:00,Video Call,Improved,Patient reported good response to treatment
+699,1172,2022-10-13 20:00:00,Email Check-in,Stable,Patient reported moderate response to treatment
+700,1173,2024-01-17 00:00:00,Video Call,No Change,Patient reported good response to treatment
+701,1174,2022-10-27 19:00:00,Telehealth,Improved,Patient reported good response to treatment
+702,1178,2022-11-01 08:00:00,Email Check-in,Stable,Patient reported good response to treatment
+703,1179,2023-01-10 12:00:00,Telehealth,Improved,Patient reported good response to treatment
+704,1180,2023-01-17 19:00:00,Video Call,Worsened,Patient reported good response to treatment
+705,1186,2023-12-14 09:00:00,In-Person Visit,No Change,Patient reported good response to treatment
+706,1187,2022-08-19 16:00:00,Telehealth,Improved,Patient reported moderate response to treatment
+707,1188,2023-01-12 21:00:00,Telehealth,Worsened,Patient reported good response to treatment
+708,1191,2022-05-25 14:00:00,Telehealth,Stable,Patient reported poor response to treatment
+709,1192,2023-10-25 04:00:00,Video Call,Improved,Patient reported moderate response to treatment
+710,1194,2022-07-23 07:00:00,In-Person Visit,Improved,Patient reported good response to treatment
+711,1195,2023-03-19 22:00:00,Phone Call,Stable,Patient reported good response to treatment
+712,1196,2024-01-10 10:00:00,Telehealth,Improved,Patient reported good response to treatment
+713,1197,2023-03-26 10:00:00,In-Person Visit,Improved,Patient reported moderate response to treatment
+714,1201,2022-12-16 16:00:00,Phone Call,Adverse Event,Patient reported moderate response to treatment
+715,1202,2023-09-06 12:00:00,Video Call,No Change,Patient reported moderate response to treatment
+716,1203,2022-12-04 13:00:00,In-Person Visit,Improved,Patient reported moderate response to treatment
+717,1204,2023-01-02 06:00:00,Video Call,No Change,Patient reported moderate response to treatment
+718,1205,2023-01-21 22:00:00,Telehealth,No Change,Patient reported good response to treatment
+719,1206,2023-01-10 12:00:00,In-Person Visit,Worsened,Patient reported poor response to treatment
+720,1207,2022-08-11 15:00:00,Telehealth,Improved,Patient reported poor response to treatment
+721,1211,2023-03-25 04:00:00,Phone Call,Stable,Patient reported poor response to treatment
+722,1213,2022-12-01 20:00:00,In-Person Visit,Improved,Patient reported moderate response to treatment
+723,1217,2023-05-17 05:00:00,Telehealth,Stable,Patient reported poor response to treatment
+724,1218,2023-10-09 12:00:00,In-Person Visit,Improved,Patient reported moderate response to treatment
+725,1220,2023-06-17 15:00:00,Phone Call,Improved,Patient reported poor response to treatment
+726,1221,2023-01-26 20:00:00,Email Check-in,Improved,Patient reported good response to treatment
+727,1223,2022-05-30 22:00:00,In-Person Visit,No Change,Patient reported good response to treatment
+728,1224,2023-06-13 04:00:00,Email Check-in,Improved,Patient reported good response to treatment
+729,1225,2022-10-30 13:00:00,Telehealth,Improved,Patient reported poor response to treatment
+730,1228,2022-03-23 06:00:00,In-Person Visit,Improved,Patient reported moderate response to treatment
+731,1230,2023-09-16 08:00:00,Video Call,Improved,Patient reported good response to treatment
+732,1231,2023-12-24 04:00:00,In-Person Visit,Adverse Event,Patient reported poor response to treatment
+733,1232,2024-01-09 20:00:00,Video Call,Improved,Patient reported good response to treatment
+734,1233,2022-01-23 13:00:00,Email Check-in,Improved,Patient reported poor response to treatment
+735,1234,2023-05-23 14:00:00,Video Call,Stable,Patient reported moderate response to treatment
+736,1236,2022-08-30 16:00:00,Video Call,Improved,Patient reported good response to treatment
+737,1237,2024-01-20 14:00:00,Video Call,No Change,Patient reported good response to treatment
+738,1240,2022-03-30 09:00:00,In-Person Visit,Improved,Patient reported poor response to treatment
+739,1242,2023-11-13 02:00:00,Video Call,Stable,Patient reported moderate response to treatment
+740,1244,2023-03-11 23:00:00,Telehealth,Worsened,Patient reported moderate response to treatment
+741,1246,2022-06-29 00:00:00,Telehealth,Worsened,Patient reported moderate response to treatment
+742,1247,2023-02-09 15:00:00,In-Person Visit,Worsened,Patient reported poor response to treatment
+743,1253,2023-07-08 15:00:00,Telehealth,No Change,Patient reported good response to treatment
+744,1255,2023-07-26 10:00:00,In-Person Visit,Adverse Event,Patient reported good response to treatment
+745,1257,2022-09-02 09:00:00,Video Call,Worsened,Patient reported good response to treatment
+746,1258,2022-11-25 13:00:00,Phone Call,Stable,Patient reported moderate response to treatment
+747,1259,2023-05-08 13:00:00,In-Person Visit,Stable,Patient reported poor response to treatment
+748,1260,2022-08-30 07:00:00,Telehealth,Worsened,Patient reported poor response to treatment
+749,1261,2022-04-28 23:00:00,Telehealth,Improved,Patient reported good response to treatment
+750,1262,2022-08-04 11:00:00,Phone Call,Stable,Patient reported poor response to treatment
+751,1264,2023-08-20 16:00:00,In-Person Visit,Improved,Patient reported good response to treatment
+752,1266,2023-07-09 20:00:00,Telehealth,No Change,Patient reported moderate response to treatment
+753,1267,2022-10-26 09:00:00,Email Check-in,Improved,Patient reported moderate response to treatment
+754,1268,2022-01-25 08:00:00,Video Call,Discontinued Treatment,Patient reported moderate response to treatment
+755,1269,2022-01-20 16:00:00,Phone Call,Stable,Patient reported poor response to treatment
+756,1270,2023-08-06 01:00:00,In-Person Visit,Worsened,Patient reported good response to treatment
+757,1271,2023-08-18 10:00:00,In-Person Visit,Stable,Patient reported moderate response to treatment
+758,1273,2024-01-09 09:00:00,Email Check-in,Stable,Patient reported moderate response to treatment
+759,1274,2022-06-28 10:00:00,Email Check-in,Stable,Patient reported good response to treatment
+760,1277,2023-10-16 22:00:00,Phone Call,Stable,Patient reported poor response to treatment
+761,1281,2023-10-02 23:00:00,Phone Call,Improved,Patient reported poor response to treatment
+762,1282,2023-10-10 06:00:00,Phone Call,Worsened,Patient reported good response to treatment
+763,1284,2024-01-11 17:00:00,Phone Call,Improved,Patient reported good response to treatment
+764,1285,2023-04-24 19:00:00,Telehealth,Worsened,Patient reported moderate response to treatment
+765,1287,2023-10-09 00:00:00,Video Call,Improved,Patient reported moderate response to treatment
+766,1288,2022-09-11 13:00:00,Telehealth,Stable,Patient reported poor response to treatment
+767,1293,2023-06-03 13:00:00,Telehealth,No Change,Patient reported moderate response to treatment
+768,1294,2023-10-08 10:00:00,Video Call,Improved,Patient reported poor response to treatment
+769,1295,2023-10-03 06:00:00,Phone Call,Worsened,Patient reported good response to treatment
+770,1299,2023-11-04 04:00:00,Video Call,Stable,Patient reported poor response to treatment
+771,1301,2023-05-02 08:00:00,Phone Call,Stable,Patient reported good response to treatment
+772,1302,2022-12-18 10:00:00,Email Check-in,Adverse Event,Patient reported poor response to treatment
+773,1304,2022-11-19 08:00:00,Phone Call,Stable,Patient reported moderate response to treatment
+774,1305,2022-06-03 18:00:00,Telehealth,Stable,Patient reported poor response to treatment
+775,1308,2023-06-26 15:00:00,Email Check-in,Improved,Patient reported moderate response to treatment
+776,1309,2023-07-11 18:00:00,Video Call,Adverse Event,Patient reported poor response to treatment
+777,1310,2022-05-09 03:00:00,Phone Call,Improved,Patient reported moderate response to treatment
+778,1311,2023-11-27 04:00:00,Telehealth,Improved,Patient reported moderate response to treatment
+779,1312,2022-04-17 22:00:00,Video Call,Worsened,Patient reported good response to treatment
+780,1313,2023-04-03 19:00:00,In-Person Visit,No Change,Patient reported moderate response to treatment
+781,1314,2023-01-16 22:00:00,In-Person Visit,Stable,Patient reported good response to treatment
+782,1315,2022-08-19 10:00:00,Email Check-in,Improved,Patient reported poor response to treatment
+783,1316,2022-08-11 06:00:00,Email Check-in,Improved,Patient reported moderate response to treatment
+784,1317,2022-06-24 06:00:00,Phone Call,Improved,Patient reported moderate response to treatment
+785,1320,2023-09-26 22:00:00,In-Person Visit,No Change,Patient reported good response to treatment
+786,1321,2022-10-09 06:00:00,Phone Call,Discontinued Treatment,Patient reported moderate response to treatment
+787,1326,2022-02-14 12:00:00,Telehealth,Improved,Patient reported moderate response to treatment
+788,1327,2022-07-07 07:00:00,Telehealth,Stable,Patient reported moderate response to treatment
+789,1328,2022-05-10 06:00:00,Telehealth,Improved,Patient reported moderate response to treatment
+790,1329,2022-03-07 05:00:00,Video Call,Improved,Patient reported poor response to treatment
+791,1330,2023-02-20 17:00:00,In-Person Visit,Adverse Event,Patient reported poor response to treatment
+792,1340,2022-04-07 02:00:00,In-Person Visit,Stable,Patient reported moderate response to treatment
+793,1343,2023-02-10 09:00:00,Video Call,Discontinued Treatment,Patient reported moderate response to treatment
+794,1346,2023-04-17 03:00:00,Video Call,No Change,Patient reported moderate response to treatment
+795,1347,2023-04-24 01:00:00,Telehealth,Worsened,Patient reported moderate response to treatment
+796,1349,2022-03-12 20:00:00,Telehealth,Improved,Patient reported poor response to treatment
+797,1350,2022-06-15 17:00:00,Video Call,Improved,Patient reported moderate response to treatment
+798,1351,2023-05-15 08:00:00,Email Check-in,Stable,Patient reported poor response to treatment
+799,1354,2022-10-14 04:00:00,Email Check-in,Stable,Patient reported good response to treatment
+800,1355,2023-03-22 09:00:00,In-Person Visit,Stable,Patient reported poor response to treatment
+801,1356,2023-03-30 09:00:00,Video Call,Improved,Patient reported good response to treatment
+802,1357,2023-08-18 23:00:00,Video Call,Adverse Event,Patient reported good response to treatment
+803,1359,2022-02-03 23:00:00,Telehealth,Improved,Patient reported moderate response to treatment
+804,1360,2023-02-02 05:00:00,Telehealth,No Change,Patient reported good response to treatment
+805,1361,2023-09-12 09:00:00,Telehealth,Improved,Patient reported good response to treatment
+806,1362,2023-11-29 04:00:00,Email Check-in,No Change,Patient reported poor response to treatment
+807,1363,2022-06-08 16:00:00,Phone Call,Discontinued Treatment,Patient reported poor response to treatment
+808,1364,2024-01-05 16:00:00,In-Person Visit,No Change,Patient reported moderate response to treatment
+809,1365,2024-01-10 00:00:00,Video Call,Stable,Patient reported poor response to treatment
+810,1366,2022-08-24 14:00:00,Email Check-in,Adverse Event,Patient reported moderate response to treatment
+811,1367,2022-08-27 20:00:00,Email Check-in,No Change,Patient reported good response to treatment
+812,1368,2023-08-25 04:00:00,Email Check-in,Improved,Patient reported moderate response to treatment
+813,1370,2024-01-05 12:00:00,In-Person Visit,Improved,Patient reported moderate response to treatment
+814,1371,2022-03-16 05:00:00,In-Person Visit,Adverse Event,Patient reported moderate response to treatment
+815,1373,2023-10-17 18:00:00,Telehealth,Stable,Patient reported moderate response to treatment
+816,1374,2022-12-07 01:00:00,Email Check-in,Stable,Patient reported moderate response to treatment
+817,1375,2022-11-28 02:00:00,Email Check-in,Improved,Patient reported poor response to treatment
+818,1378,2023-07-26 10:00:00,Video Call,Improved,Patient reported good response to treatment
+819,1379,2022-09-03 15:00:00,Email Check-in,Stable,Patient reported good response to treatment
+820,1381,2022-05-21 18:00:00,Email Check-in,Stable,Patient reported good response to treatment
+821,1382,2022-06-03 02:00:00,Video Call,Discontinued Treatment,Patient reported poor response to treatment
+822,1383,2023-02-02 16:00:00,Email Check-in,Improved,Patient reported moderate response to treatment
+823,1384,2022-11-03 15:00:00,In-Person Visit,Improved,Patient reported poor response to treatment
+824,1385,2023-05-24 11:00:00,Video Call,Improved,Patient reported moderate response to treatment
+825,1386,2023-10-09 17:00:00,Phone Call,Stable,Patient reported moderate response to treatment
+826,1387,2023-12-02 15:00:00,Phone Call,Stable,Patient reported moderate response to treatment
+827,1389,2022-04-22 16:00:00,Phone Call,Improved,Patient reported poor response to treatment
+828,1390,2023-04-26 05:00:00,In-Person Visit,Adverse Event,Patient reported good response to treatment
+829,1392,2022-12-06 18:00:00,Telehealth,Stable,Patient reported good response to treatment
+830,1396,2023-02-10 17:00:00,Telehealth,Improved,Patient reported moderate response to treatment
+831,1397,2023-03-21 07:00:00,In-Person Visit,Improved,Patient reported moderate response to treatment
+832,1399,2023-03-04 07:00:00,Video Call,Improved,Patient reported poor response to treatment
+833,1401,2023-01-31 07:00:00,In-Person Visit,No Change,Patient reported poor response to treatment
+834,1402,2022-02-17 03:00:00,Phone Call,No Change,Patient reported poor response to treatment
+835,1403,2022-12-25 01:00:00,In-Person Visit,Improved,Patient reported moderate response to treatment
+836,1404,2022-09-27 00:00:00,In-Person Visit,Adverse Event,Patient reported good response to treatment
+837,1408,2023-03-10 00:00:00,Phone Call,Improved,Patient reported poor response to treatment
+838,1409,2022-07-18 16:00:00,Video Call,Stable,Patient reported good response to treatment
+839,1410,2023-06-11 00:00:00,Video Call,No Change,Patient reported good response to treatment
+840,1413,2023-02-26 15:00:00,Telehealth,No Change,Patient reported moderate response to treatment
+841,1414,2023-08-05 02:00:00,Telehealth,Discontinued Treatment,Patient reported good response to treatment
+842,1415,2023-08-08 16:00:00,In-Person Visit,Stable,Patient reported poor response to treatment
+843,1417,2022-03-31 16:00:00,Email Check-in,Worsened,Patient reported good response to treatment
+844,1418,2022-03-26 01:00:00,Video Call,Stable,Patient reported moderate response to treatment
+845,1423,2023-02-12 23:00:00,Email Check-in,Improved,Patient reported poor response to treatment
+846,1425,2022-07-22 06:00:00,Telehealth,Stable,Patient reported poor response to treatment
+847,1426,2023-10-15 23:00:00,In-Person Visit,No Change,Patient reported poor response to treatment
+848,1427,2023-06-18 22:00:00,Video Call,Stable,Patient reported moderate response to treatment
+849,1428,2023-07-08 07:00:00,Phone Call,Improved,Patient reported moderate response to treatment
+850,1430,2022-07-30 01:00:00,Video Call,Improved,Patient reported poor response to treatment
+851,1431,2023-02-06 10:00:00,In-Person Visit,Stable,Patient reported moderate response to treatment
+852,1432,2022-05-14 18:00:00,Telehealth,Improved,Patient reported good response to treatment
+853,1434,2023-10-28 18:00:00,Phone Call,Improved,Patient reported moderate response to treatment
+854,1435,2023-02-11 13:00:00,Email Check-in,Improved,Patient reported poor response to treatment
+855,1437,2022-07-06 19:00:00,Video Call,Adverse Event,Patient reported moderate response to treatment
+856,1440,2023-09-25 19:00:00,Video Call,Stable,Patient reported poor response to treatment
+857,1442,2022-06-26 03:00:00,Email Check-in,Improved,Patient reported good response to treatment
+858,1443,2022-06-17 03:00:00,Phone Call,Adverse Event,Patient reported good response to treatment
+859,1444,2023-08-05 07:00:00,In-Person Visit,Stable,Patient reported moderate response to treatment
+860,1445,2023-05-13 19:00:00,Telehealth,Stable,Patient reported moderate response to treatment
+861,1446,2023-05-17 19:00:00,Video Call,Improved,Patient reported good response to treatment
+862,1448,2023-09-21 04:00:00,In-Person Visit,Stable,Patient reported poor response to treatment
+863,1450,2023-06-02 06:00:00,Phone Call,No Change,Patient reported moderate response to treatment
+864,1452,2023-01-07 11:00:00,Phone Call,Stable,Patient reported poor response to treatment
+865,1453,2022-09-19 23:00:00,In-Person Visit,Stable,Patient reported good response to treatment
+866,1454,2023-02-13 21:00:00,Phone Call,Worsened,Patient reported poor response to treatment
+867,1455,2023-01-27 07:00:00,Email Check-in,Improved,Patient reported moderate response to treatment
+868,1457,2023-08-04 11:00:00,Phone Call,Improved,Patient reported moderate response to treatment
+869,1458,2023-03-13 23:00:00,In-Person Visit,No Change,Patient reported good response to treatment
+870,1459,2023-03-25 14:00:00,Email Check-in,Worsened,Patient reported moderate response to treatment
+871,1460,2023-12-04 04:00:00,Phone Call,No Change,Patient reported good response to treatment
+872,1461,2023-05-20 20:00:00,Telehealth,Improved,Patient reported good response to treatment
+873,1462,2023-01-27 23:00:00,Email Check-in,Worsened,Patient reported moderate response to treatment
+874,1465,2023-03-07 00:00:00,Phone Call,Stable,Patient reported moderate response to treatment
+875,1466,2022-05-02 20:00:00,Telehealth,Adverse Event,Patient reported moderate response to treatment
+876,1467,2022-06-07 07:00:00,Email Check-in,Adverse Event,Patient reported good response to treatment
+877,1472,2022-05-13 19:00:00,Phone Call,Improved,Patient reported poor response to treatment
+878,1474,2022-06-19 06:00:00,Email Check-in,Stable,Patient reported good response to treatment
+879,1476,2022-10-12 21:00:00,Telehealth,No Change,Patient reported poor response to treatment
+880,1477,2022-04-01 18:00:00,Video Call,Improved,Patient reported moderate response to treatment
+881,1478,2023-06-25 14:00:00,Phone Call,Adverse Event,Patient reported moderate response to treatment
+882,1479,2023-06-02 01:00:00,In-Person Visit,No Change,Patient reported poor response to treatment
+883,1480,2023-06-19 18:00:00,Telehealth,Improved,Patient reported good response to treatment
+884,1482,2022-12-26 20:00:00,In-Person Visit,Stable,Patient reported good response to treatment
+885,1485,2023-08-12 18:00:00,Email Check-in,Improved,Patient reported moderate response to treatment
+886,1487,2023-01-10 02:00:00,Phone Call,Stable,Patient reported poor response to treatment
+887,1488,2022-03-13 03:00:00,In-Person Visit,Improved,Patient reported poor response to treatment
+888,1489,2023-02-27 09:00:00,Email Check-in,Worsened,Patient reported moderate response to treatment
+889,1490,2023-06-17 18:00:00,Email Check-in,Improved,Patient reported moderate response to treatment
+890,1491,2023-08-27 16:00:00,Email Check-in,Worsened,Patient reported good response to treatment
+891,1492,2023-08-25 17:00:00,In-Person Visit,Improved,Patient reported moderate response to treatment
+892,1493,2022-11-22 03:00:00,In-Person Visit,Improved,Patient reported poor response to treatment
+893,1494,2022-04-05 16:00:00,Email Check-in,Improved,Patient reported good response to treatment
+894,1496,2023-03-24 07:00:00,In-Person Visit,Stable,Patient reported good response to treatment
+895,1497,2022-08-01 03:00:00,Email Check-in,Worsened,Patient reported poor response to treatment
+896,1498,2022-02-23 15:00:00,Video Call,Worsened,Patient reported good response to treatment
+897,1499,2022-08-24 21:00:00,Telehealth,Stable,Patient reported poor response to treatment
+898,1501,2022-08-12 17:00:00,Phone Call,Worsened,Patient reported poor response to treatment
+899,1502,2023-03-04 01:00:00,Phone Call,Stable,Patient reported good response to treatment
+900,1504,2022-09-09 07:00:00,Phone Call,Improved,Patient reported poor response to treatment
+901,1506,2023-05-09 20:00:00,Video Call,No Change,Patient reported moderate response to treatment
+902,1507,2023-03-12 11:00:00,Phone Call,Worsened,Patient reported moderate response to treatment
+903,1508,2022-06-13 05:00:00,Email Check-in,Improved,Patient reported good response to treatment
+904,1509,2022-05-23 02:00:00,Video Call,Improved,Patient reported good response to treatment
+905,1511,2023-12-25 23:00:00,Phone Call,Stable,Patient reported poor response to treatment
+906,1512,2022-02-23 14:00:00,Telehealth,Stable,Patient reported poor response to treatment
+907,1513,2022-08-26 06:00:00,Email Check-in,Stable,Patient reported poor response to treatment
+908,1515,2023-04-09 04:00:00,Email Check-in,Stable,Patient reported moderate response to treatment
+909,1517,2023-11-17 16:00:00,In-Person Visit,Stable,Patient reported moderate response to treatment
+910,1518,2022-12-05 07:00:00,In-Person Visit,Improved,Patient reported moderate response to treatment
+911,1519,2022-07-01 18:00:00,Email Check-in,Improved,Patient reported moderate response to treatment
+912,1521,2022-04-29 04:00:00,Telehealth,Stable,Patient reported moderate response to treatment
+913,1522,2022-04-23 05:00:00,Phone Call,Stable,Patient reported poor response to treatment
+914,1524,2023-09-03 03:00:00,In-Person Visit,Improved,Patient reported moderate response to treatment
+915,1525,2022-02-22 06:00:00,Telehealth,Discontinued Treatment,Patient reported poor response to treatment
+916,1528,2022-05-24 20:00:00,Email Check-in,Stable,Patient reported poor response to treatment
+917,1531,2022-04-26 01:00:00,Telehealth,Improved,Patient reported poor response to treatment
+918,1532,2023-03-03 01:00:00,Email Check-in,Improved,Patient reported good response to treatment
+919,1533,2023-03-16 20:00:00,Email Check-in,Improved,Patient reported moderate response to treatment
+920,1535,2023-09-29 08:00:00,Telehealth,Stable,Patient reported poor response to treatment
+921,1536,2022-07-23 17:00:00,Email Check-in,Stable,Patient reported moderate response to treatment
+922,1539,2023-04-29 22:00:00,Email Check-in,No Change,Patient reported poor response to treatment
+923,1540,2023-07-26 02:00:00,Video Call,Stable,Patient reported good response to treatment
+924,1542,2023-08-02 10:00:00,Video Call,Stable,Patient reported moderate response to treatment
+925,1544,2023-06-19 11:00:00,Video Call,Stable,Patient reported good response to treatment
+926,1547,2023-02-06 15:00:00,Video Call,Stable,Patient reported poor response to treatment
+927,1548,2022-02-19 18:00:00,Telehealth,Stable,Patient reported good response to treatment
+928,1549,2022-04-27 05:00:00,Phone Call,No Change,Patient reported poor response to treatment
+929,1553,2023-12-08 00:00:00,Phone Call,Improved,Patient reported moderate response to treatment
+930,1557,2023-09-02 21:00:00,Video Call,Improved,Patient reported poor response to treatment
+931,1558,2023-11-07 22:00:00,Video Call,Improved,Patient reported moderate response to treatment
+932,1559,2022-03-12 22:00:00,Email Check-in,Improved,Patient reported moderate response to treatment
+933,1561,2022-01-17 19:00:00,Email Check-in,Improved,Patient reported good response to treatment
+934,1562,2022-04-02 07:00:00,Email Check-in,Improved,Patient reported poor response to treatment
+935,1563,2023-06-17 12:00:00,In-Person Visit,Improved,Patient reported moderate response to treatment
+936,1564,2023-08-28 09:00:00,Email Check-in,Improved,Patient reported good response to treatment
+937,1567,2023-07-26 17:00:00,In-Person Visit,Improved,Patient reported poor response to treatment
+938,1568,2022-08-20 08:00:00,Video Call,Stable,Patient reported good response to treatment
+939,1570,2023-08-26 19:00:00,In-Person Visit,Adverse Event,Patient reported poor response to treatment
+940,1571,2022-08-31 01:00:00,Telehealth,Improved,Patient reported moderate response to treatment
+941,1574,2022-06-14 16:00:00,Video Call,Stable,Patient reported poor response to treatment
+942,1577,2022-02-20 07:00:00,Telehealth,Improved,Patient reported moderate response to treatment
+943,1578,2023-06-15 03:00:00,Phone Call,No Change,Patient reported moderate response to treatment
+944,1579,2023-12-28 01:00:00,Phone Call,Improved,Patient reported moderate response to treatment
+945,1580,2023-12-26 20:00:00,In-Person Visit,Stable,Patient reported good response to treatment
+946,1582,2023-09-23 04:00:00,In-Person Visit,Stable,Patient reported moderate response to treatment
+947,1583,2022-11-11 07:00:00,Telehealth,Improved,Patient reported moderate response to treatment
+948,1584,2024-01-06 09:00:00,Telehealth,Discontinued Treatment,Patient reported good response to treatment
+949,1586,2023-09-04 13:00:00,In-Person Visit,No Change,Patient reported good response to treatment
+950,1587,2023-09-07 00:00:00,Telehealth,Improved,Patient reported moderate response to treatment
+951,1588,2023-08-24 22:00:00,Email Check-in,Worsened,Patient reported good response to treatment
+952,1589,2023-07-11 09:00:00,Telehealth,Improved,Patient reported good response to treatment
+953,1590,2023-10-14 01:00:00,Telehealth,Improved,Patient reported poor response to treatment
+954,1591,2022-10-13 05:00:00,In-Person Visit,Improved,Patient reported good response to treatment
+955,1593,2023-09-25 03:00:00,Video Call,Improved,Patient reported moderate response to treatment
+956,1594,2023-08-06 00:00:00,Video Call,Improved,Patient reported good response to treatment
+957,1595,2023-02-21 08:00:00,In-Person Visit,Improved,Patient reported good response to treatment
+958,1598,2022-05-18 21:00:00,Telehealth,Improved,Patient reported good response to treatment
+959,1599,2022-05-15 02:00:00,Phone Call,Improved,Patient reported good response to treatment
+960,1600,2022-07-30 22:00:00,In-Person Visit,Discontinued Treatment,Patient reported poor response to treatment
+961,1601,2022-03-13 01:00:00,Telehealth,Worsened,Patient reported good response to treatment
+962,1602,2022-03-07 23:00:00,In-Person Visit,Improved,Patient reported good response to treatment
+963,1604,2022-04-04 01:00:00,Video Call,Improved,Patient reported good response to treatment
+964,1605,2022-04-05 15:00:00,Phone Call,Stable,Patient reported poor response to treatment
+965,1607,2022-05-28 04:00:00,Phone Call,Stable,Patient reported moderate response to treatment
+966,1608,2023-04-26 03:00:00,Video Call,Improved,Patient reported good response to treatment
+967,1609,2023-10-24 08:00:00,Email Check-in,Improved,Patient reported poor response to treatment
+968,1610,2022-04-15 11:00:00,In-Person Visit,No Change,Patient reported poor response to treatment
+969,1611,2022-03-30 23:00:00,Video Call,Improved,Patient reported good response to treatment
+970,1613,2023-04-18 10:00:00,Telehealth,Stable,Patient reported moderate response to treatment
+971,1614,2022-07-08 00:00:00,Email Check-in,Worsened,Patient reported good response to treatment
+972,1616,2023-04-25 19:00:00,Video Call,Worsened,Patient reported good response to treatment
+973,1617,2022-06-30 22:00:00,Telehealth,Stable,Patient reported poor response to treatment
+974,1619,2023-05-04 14:00:00,Email Check-in,No Change,Patient reported moderate response to treatment
+975,1620,2023-12-09 06:00:00,Telehealth,Discontinued Treatment,Patient reported good response to treatment
+976,1622,2023-02-14 10:00:00,Phone Call,Stable,Patient reported poor response to treatment
+977,1623,2023-07-28 22:00:00,Email Check-in,Discontinued Treatment,Patient reported poor response to treatment
+978,1624,2023-05-26 17:00:00,Email Check-in,Discontinued Treatment,Patient reported poor response to treatment
+979,1625,2022-02-19 00:00:00,Phone Call,Stable,Patient reported good response to treatment
+980,1626,2022-02-02 06:00:00,Telehealth,Improved,Patient reported poor response to treatment
+981,1627,2023-01-15 15:00:00,Email Check-in,Worsened,Patient reported good response to treatment
+982,1629,2022-04-27 09:00:00,Video Call,Worsened,Patient reported moderate response to treatment
+983,1631,2022-07-17 12:00:00,Email Check-in,Improved,Patient reported poor response to treatment
+984,1632,2022-06-12 13:00:00,In-Person Visit,Discontinued Treatment,Patient reported poor response to treatment
+985,1633,2022-07-15 07:00:00,In-Person Visit,Improved,Patient reported good response to treatment
+986,1634,2022-07-14 19:00:00,In-Person Visit,No Change,Patient reported poor response to treatment
+987,1637,2023-10-21 03:00:00,In-Person Visit,Stable,Patient reported good response to treatment
+988,1638,2023-05-03 12:00:00,Telehealth,Stable,Patient reported moderate response to treatment
+989,1639,2022-09-07 01:00:00,Video Call,Improved,Patient reported moderate response to treatment
+990,1644,2022-01-23 03:00:00,Email Check-in,Adverse Event,Patient reported poor response to treatment
+991,1645,2022-03-27 00:00:00,Phone Call,Discontinued Treatment,Patient reported moderate response to treatment
+992,1646,2023-07-27 11:00:00,In-Person Visit,Discontinued Treatment,Patient reported moderate response to treatment
+993,1647,2023-07-18 13:00:00,In-Person Visit,Improved,Patient reported moderate response to treatment
+994,1648,2022-07-23 12:00:00,In-Person Visit,Improved,Patient reported moderate response to treatment
+995,1649,2022-07-26 13:00:00,Email Check-in,No Change,Patient reported poor response to treatment
+996,1650,2023-03-30 05:00:00,Email Check-in,Improved,Patient reported poor response to treatment
+997,1651,2023-06-23 21:00:00,In-Person Visit,Stable,Patient reported poor response to treatment
+998,1652,2023-02-13 02:00:00,Email Check-in,Improved,Patient reported moderate response to treatment
+999,1654,2023-11-10 23:00:00,In-Person Visit,Improved,Patient reported moderate response to treatment
+1000,1655,2023-01-17 05:00:00,Email Check-in,Stable,Patient reported moderate response to treatment
+1001,1657,2023-07-21 02:00:00,Phone Call,Discontinued Treatment,Patient reported good response to treatment
+1002,1659,2022-10-17 15:00:00,Phone Call,Stable,Patient reported poor response to treatment
+1003,1660,2022-10-17 00:00:00,Phone Call,Improved,Patient reported good response to treatment
+1004,1662,2022-12-30 20:00:00,Video Call,Improved,Patient reported moderate response to treatment
+1005,1663,2024-01-12 14:00:00,Phone Call,No Change,Patient reported moderate response to treatment
